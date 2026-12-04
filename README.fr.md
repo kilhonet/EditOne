@@ -151,7 +151,7 @@ Saisissez un nom de compte (par exemple `www`) dans **Modifier en tant qu'autre 
 Faites glisser des dossiers ou fichiers du serveur depuis le volet de gauche vers l'Explorateur Windows pour les télécharger, et déposez des fichiers ou dossiers de l'Explorateur sur un dossier du serveur pour les envoyer. Si un élément du même nom existe, EditOne demande **[Écraser]** ou **[Ignorer]**. Un clic droit sur un fichier du serveur permet aussi **Nouveau fichier** · **Nouveau dossier** · **Renommer** · **Supprimer**.
 
 **Confier la modification de fichiers à l'IA**
-1. Dans **Paramètres > Extensions**, cliquez sur **[Use]** à côté de l'agent IA à utiliser : il est installé.
+1. Dans **Paramètres > Extensions**, cliquez sur **[Utiliser]** à côté de l'agent IA à utiliser : il est installé.
 2. Avec un fichier ouvert, cliquez sur l'icône de l'agent en haut à droite pour ouvrir un onglet de discussion. La première fois, connectez-vous avec le compte de ce service.
 3. Dites par exemple « ajoute des commentaires à cette fonction » : l'IA lit le fichier et le modifie. Elle connaît le fichier ouvert et le texte sélectionné, il suffit donc de dire « ce fichier » ou « la partie sélectionnée ». Les fichiers ouverts depuis un serveur se confient de la même façon.
 4. Sous la réponse, la liste des fichiers modifiés apparaît. Cliquez sur une ligne de fichier pour voir dans l'éditeur les lignes ajoutées en vert et les lignes supprimées en rouge ; **[Rétablir]** annule d'un coup tout ce que cette discussion a modifié.

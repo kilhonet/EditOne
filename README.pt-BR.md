@@ -151,7 +151,7 @@ Digite o nome de uma conta (ex.: `www`) em **Editar como outro usuário (sudo)**
 Arraste pastas ou arquivos do servidor do painel esquerdo para o Explorador do Windows para baixá-los, e solte arquivos ou pastas do Explorador em uma pasta do servidor para enviá-los. Se já existir um item com o mesmo nome, você escolhe entre **[Substituir]** e **[Ignorar]**. Clicando com o botão direito em um arquivo do servidor você também pode usar Novo arquivo · Nova pasta · Renomear · Excluir.
 
 **Pedir à IA que edite arquivos**
-1. Em **Configurações > Extensions**, clique em **[Use]** no agente de IA que quiser usar, e ele será instalado.
+1. Em **Configurações > Extensões**, clique em **[Usar]** no agente de IA que quiser usar, e ele será instalado.
 2. Com um arquivo aberto, clique no ícone do agente no canto superior direito para abrir uma aba de conversa. Na primeira vez, entre com a sua conta desse serviço.
 3. Peça algo como "adicione comentários a esta função", e a IA lê e edita o arquivo. Ela sabe qual arquivo está aberto e qual texto você selecionou, então basta dizer "este arquivo" ou "a parte selecionada". Arquivos abertos de um servidor funcionam do mesmo jeito.
 4. Abaixo da resposta aparece a lista de arquivos alterados. Clique na linha de um arquivo para ver no editor as linhas adicionadas em verde e as removidas em vermelho, e **[Reverter]** desfaz de uma vez tudo o que aquela conversa alterou.
@@ -195,7 +195,7 @@ Tudo é alterado em **Configurações** (**Ferramentas > Configurações**) e ap
 | Geral | Recuo automático | Ligado |
 | Geral | Continuar a última sessão ao iniciar | Ligado |
 | Geral | Usar menu de contexto | Ativado pelo instalador |
-| Extensions | Usar · remover agentes de IA | Nenhum |
+| Extensões | Usar · remover agentes de IA | Nenhum |
 | Associações | Extensões abertas no EditOne com clique duplo | Nenhuma |
 
 Números de linha · Mostrar espaços em branco · Quebra automática de linha · Guias de recuo · Realçar palavra igual · Dobramento de código são ativados e desativados no menu **Exibir**. O tamanho da janela, a largura do painel esquerdo e a divisão da tela são restaurados na próxima vez que você abrir o programa. **Sobre** mostra a versão e as licenças de código aberto.

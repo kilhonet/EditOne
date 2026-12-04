@@ -151,7 +151,7 @@ Si escribes un nombre de cuenta (p. ej. `www`) en **Editar como otro usuario (su
 Arrastra carpetas o archivos del servidor desde el panel izquierdo al Explorador de Windows para descargarlos, y suelta archivos o carpetas del Explorador en una carpeta del servidor para subirlos. Si ya existe el mismo nombre, se te pregunta **[Sobrescribir]** u **[Omitir]**. Con clic derecho en un archivo del servidor también puedes crear un archivo nuevo · una carpeta nueva, cambiar el nombre o eliminar.
 
 **Encargar a la IA que modifique tus archivos**
-1. En **Configuración > Extensions**, pulsa **[Use]** en el agente de IA que quieras usar y se instalará.
+1. En **Configuración > Extensiones**, pulsa **[Usar]** en el agente de IA que quieras usar y se instalará.
 2. Con un archivo abierto, pulsa el icono del agente arriba a la derecha para abrir una pestaña de chat. La primera vez, inicia sesión con tu cuenta de ese servicio.
 3. Pide algo como «comenta esta función» y la IA leerá y modificará el archivo. Sabe qué archivo tienes abierto y qué texto has seleccionado, así que basta con decir «este archivo» o «la parte seleccionada». Los archivos abiertos desde un servidor funcionan igual.
 4. Debajo de la respuesta aparece la lista de archivos modificados. Al hacer clic en la línea de un archivo, el editor muestra en verde las líneas añadidas y en rojo las eliminadas, y **[Revertir]** deshace de una vez todo lo que cambió ese chat.
@@ -195,7 +195,7 @@ Los ajustes se cambian en **Configuración** (**Herramientas > Configuración**)
 | General | Sangría automática | Activado |
 | General | Continuar la última sesión al iniciar | Activado |
 | General | Usar menú contextual | Activado por el instalador |
-| Extensions | Usar · quitar agentes de IA | Ninguno |
+| Extensiones | Usar · quitar agentes de IA | Ninguno |
 | Asociaciones | Extensiones que se abren en EditOne con doble clic | Ninguna |
 
 Números de línea · Mostrar espacios en blanco · Ajuste de línea · Guías de sangría · Resaltar la misma palabra · Plegado de código se activan y desactivan en el menú **Ver**. El tamaño de la ventana, el ancho del panel izquierdo y la vista dividida se restauran la próxima vez que inicias EditOne. **Acerca de** muestra la versión y las licencias de código abierto.
