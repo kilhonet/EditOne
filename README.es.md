@@ -1,12 +1,12 @@
 # EditOne
 
-**Un editor de texto gratuito para Windows, ligero y rápido, con edición de archivos en servidores remotos e IA.**
+**Un editor de texto gratuito para Windows y macOS, ligero y rápido, con edición de archivos en servidores remotos e IA.**
 
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · Español · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)
 
 > Este documento es una traducción. Si hay alguna diferencia, prevalece la [versión en coreano](README.ko.md).
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2010.13%2B-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/editone?lang=es)
 
@@ -34,24 +34,27 @@ Además, abre archivos de servidores SSH, SFTP, FTP y FTPS como si fueran archiv
 - **Codificaciones** — 21 codificaciones, entre ellas UTF-8, UTF-16, CP949, Shift_JIS, GB18030 y Big5. También permite convertir de una vez todos los archivos de una carpeta.
 - **Recuperación de lo no guardado** — las pestañas que cerraste sin guardar vuelven tal cual la próxima vez que inicias EditOne.
 - **Edición en servidores remotos** — abre y guarda directamente archivos en servidores SSH, SFTP, FTP y FTPS. Antes de guardar comprueba si el archivo cambió en el servidor, y cada vez que guardas hace una copia de seguridad del contenido anterior.
-- **Agentes de IA** — encarga cambios en tus archivos conversando, revisa lo que se cambió y deshazlo todo de una vez.
+- **Agentes de IA** — encarga cambios en tus archivos conversando, sigue su trabajo, revisa lo que se cambió y deshazlo todo de una vez.
 - **9 temas, 22 idiomas** — Claro · Oscuro y además Lavanda · Menta · Sepia · Rosa · Medianoche · Bosque.
 
 ## Descarga / Instalación
 
 | Paquete | Enlace |
 |---|---|
-| Instalador | [Descargar](https://down.kilho.net/editone?lang=es) |
-| Portátil (ZIP) | [Descargar](https://down.kilho.net/editone?lang=es&nosetup) |
+| Instalador para Windows | [Descargar](https://down.kilho.net/editone?lang=es) |
+| Portátil para Windows (ZIP) | [Descargar](https://down.kilho.net/editone?lang=es&nosetup) |
+| macOS (dmg) | [Descargar](https://down.kilho.net/editone?lang=es&mac) |
 
 Para la versión portátil, descomprime el ZIP donde quieras y ejecuta `EditOne.exe`. La configuración y la lista de servidores se guardan junto al ejecutable, así que viajan contigo en una memoria USB. El menú contextual del Explorador y las asociaciones de archivos se usan en la versión instalada.
+
+En macOS, abre el dmg y arrastra EditOne a la carpeta Aplicaciones. Las pantallas y los menús de este documento se basan en la versión para Windows.
 
 ## Uso
 
 ### Primeros pasos
 
 1. Inicia EditOne.
-2. Arrastra un archivo a la ventana, usa **Archivo > Abrir** (Ctrl+O) o haz doble clic en un archivo de una carpeta en el panel izquierdo.
+2. Arrastra un archivo a la ventana, usa **Archivo > Abrir** (Ctrl+O) o haz doble clic en un archivo de una carpeta en el panel izquierdo. Para empezar algo nuevo, pulsa Ctrl+N o pega el texto copiado directamente en la pantalla vacía.
 3. Edita y pulsa **Guardar** (Ctrl+S).
 
 ### La ventana
@@ -65,7 +68,7 @@ Para la versión portátil, descomprime el ZIP donde quieras y ejecuta `EditOne.
 | **IA** | Pulsa el icono de un agente arriba a la derecha para abrir una pestaña de chat |
 | **Barra de estado** | Ruta · línea y columna · sintaxis · codificación · finales de línea. Haz clic en la línea/columna para ir a una línea |
 
-El panel izquierdo se muestra u oculta con **Ver > Explorador** (Ctrl+Shift+E), y arrastrando sus bordes puedes cambiar su ancho y la altura del árbol.
+El panel izquierdo se muestra u oculta con **Ver > Explorador** (Ctrl+Shift+E), y arrastrando sus bordes puedes cambiar su ancho y la altura del árbol. Con el ratón sobre el cuadro combinado de arriba, gira la rueda para pasar por las unidades, carpetas y servidores.
 
 ### Cómo…
 
@@ -132,7 +135,7 @@ Con archivos de más de 50 MB puedes elegir entre **Leer el principio** y **Leer
 Si vuelves a ejecutar EditOne sin ningún archivo, se abre una ventana nueva. Los archivos abiertos desde el Explorador entran como pestaña en la ventana que ya está abierta.
 
 **Editar directamente archivos de un servidor**
-1. En **Archivo > Servidores**, pulsa **[Añadir]**, introduce el nombre, el protocolo (SSH · SFTP · FTP · FTPS), el host, el puerto, el usuario, la autenticación (contraseña · clave privada · interactivo por teclado) y la carpeta inicial, y pulsa **[Aceptar]**. Si dejas la contraseña vacía, se te pedirá al conectar. Si tienes muchos servidores, puedes organizarlos en grupos.
+1. En **Archivo > Servidores**, pulsa **[Añadir]**, introduce el nombre, el protocolo (SSH · SFTP · FTP · FTPS), el host, el puerto, el usuario, la autenticación (contraseña · clave privada · interactivo por teclado) y la carpeta inicial, y pulsa **[Aceptar]**. Si dejas el nombre vacío, se usará el host como nombre; si dejas la contraseña vacía, se te pedirá al conectar. Si tienes muchos servidores, puedes organizarlos en grupos.
 2. Elige ese servidor en el cuadro combinado superior del panel izquierdo; EditOne se conecta al momento y muestra el árbol de carpetas.
 3. Haz doble clic en un archivo para abrirlo, edítalo y pulsa **Ctrl+S** para guardarlo directamente en el servidor. No hace falta descargarlo ni subirlo por separado.
 
@@ -154,15 +157,21 @@ Arrastra carpetas o archivos del servidor desde el panel izquierdo al Explorador
 1. En **Configuración > Extensiones**, pulsa **[Usar]** en el agente de IA que quieras usar y se instalará.
 2. Con un archivo abierto, pulsa el icono del agente arriba a la derecha para abrir una pestaña de chat. La primera vez, inicia sesión con tu cuenta de ese servicio.
 3. Pide algo como «comenta esta función» y la IA leerá y modificará el archivo. Sabe qué archivo tienes abierto y qué texto has seleccionado, así que basta con decir «este archivo» o «la parte seleccionada». Los archivos abiertos desde un servidor funcionan igual.
-4. Debajo de la respuesta aparece la lista de archivos modificados. Al hacer clic en la línea de un archivo, el editor muestra en verde las líneas añadidas y en rojo las eliminadas, y **[Revertir]** deshace de una vez todo lo que cambió ese chat.
+4. Debajo de la respuesta aparece la lista de archivos modificados. Al hacer clic en la línea de un archivo, el editor muestra en verde las líneas añadidas y en rojo las eliminadas (haz clic otra vez en la misma línea para quitar las marcas), y **[Revertir]** deshace de una vez todo lo que cambió ese chat.
 
 Con **[+]** puedes adjuntar archivos o imágenes, y desde los chats recientes de la parte superior puedes abrir un chat anterior y continuarlo. Un mensaje que envíes mientras el agente trabaja se envía cuando termine la respuesta actual.
+
+**Ver qué está haciendo la IA**
+Los comandos que ejecuta el agente y sus resultados, los cambios que hace (líneas añadidas en verde, eliminadas en rojo) y las imágenes aparecen en el chat junto con las respuestas, en el orden en que ocurren. Del contenido largo solo se ven unas líneas; haz clic en **… n líneas más** para abrirlo entero. Al volver a abrir un chat anterior, también aparece el trabajo realizado. El uso del contexto (%) indica cuánto ha crecido el chat; pasa el ratón por encima para ver la cantidad exacta.
 
 **Imprimir**
 **Archivo > Imprimir** (Ctrl+P). También puedes imprimir solo la selección.
 
 **Modo oscuro e idioma**
 Por defecto sigue la configuración de Windows. En **Configuración > General** puedes elegir el tema (Sistema · Claro · Oscuro · Lavanda · Menta · Sepia · Rosa · Medianoche · Bosque) y el idioma. El idioma **Sistema** sigue el formato regional de Windows.
+
+**Usarlo en macOS**
+En los atajos, pulsa `⌘` en lugar de Ctrl y `⌥` en lugar de Alt: guardar es `⌘S`, y buscar y reemplazar en una carpeta es `⇧⌘F`. La edición de archivos en servidores y los agentes de IA funcionan igual.
 
 ### Atajos de teclado
 
@@ -203,6 +212,7 @@ Números de línea · Mostrar espacios en blanco · Ajuste de línea · Guías d
 ## Requisitos
 
 - Windows 10 o Windows 11, **64 bits**
+- macOS 10.13 o posterior (Apple silicon · Intel)
 - No se necesita ningún runtime ni componente adicional.
 - Los agentes de IA se descargan la primera vez que los usas y necesitan conexión a Internet y una cuenta de ese servicio.
 

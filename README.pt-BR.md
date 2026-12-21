@@ -1,12 +1,12 @@
 # EditOne
 
-**Um editor de texto gratuito para Windows, leve e rápido, com edição de arquivos em servidores remotos e suporte a IA.**
+**Um editor de texto gratuito para Windows e macOS, leve e rápido, com edição de arquivos em servidores remotos e suporte a IA.**
 
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · Português (Brasil) · [Français](README.fr.md)
 
 > Este documento é uma tradução. Em caso de divergência, prevalece a [versão em coreano](README.ko.md).
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2010.13%2B-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/editone?lang=pt)
 
@@ -34,24 +34,27 @@ Além disso, o EditOne abre arquivos de servidores SSH, SFTP, FTP e FTPS como se
 - **Codificações** — 21 codificações, incluindo UTF-8, UTF-16, CP949, Shift_JIS, GB18030 e Big5, além da conversão em lote dos arquivos de uma pasta.
 - **Recuperação do que não foi salvo** — abas fechadas sem salvar voltam como estavam na próxima vez que você abrir o programa.
 - **Edição em servidores remotos** — abra e salve arquivos direto em servidores SSH, SFTP, FTP e FTPS. Antes de salvar, o EditOne verifica se o arquivo mudou no servidor e, a cada salvamento, faz backup do conteúdo anterior.
-- **Agentes de IA** — peça pelo chat que um agente edite arquivos, veja o que ele alterou e reverta tudo de uma vez.
+- **Agentes de IA** — peça pelo chat que um agente edite arquivos, acompanhe o trabalho, veja o que ele alterou e reverta tudo de uma vez.
 - **9 temas, 22 idiomas** — Claro · Escuro e também Lavanda · Menta · Sépia · Rosa · Meia-noite · Floresta.
 
 ## Download / Instalação
 
 | Pacote | Link |
 |---|---|
-| Instalador | [Baixar](https://down.kilho.net/editone?lang=pt) |
-| Portátil (ZIP) | [Baixar](https://down.kilho.net/editone?lang=pt&nosetup) |
+| Instalador para Windows | [Baixar](https://down.kilho.net/editone?lang=pt) |
+| Portátil para Windows (ZIP) | [Baixar](https://down.kilho.net/editone?lang=pt&nosetup) |
+| macOS (dmg) | [Baixar](https://down.kilho.net/editone?lang=pt&mac) |
 
 Na versão portátil, descompacte o ZIP em qualquer lugar e execute `EditOne.exe`. As configurações e a lista de servidores ficam ao lado do executável, então acompanham você em um pen drive. O menu de contexto do Explorador e as associações de arquivo são usados na versão instalada.
+
+No macOS, abra o dmg e arraste o EditOne para a pasta Aplicativos. As telas e os menus deste documento se baseiam na versão para Windows.
 
 ## Como usar
 
 ### Primeiros passos
 
 1. Abra o EditOne.
-2. Arraste um arquivo para a janela, use **Arquivo > Abrir** (Ctrl+O) ou dê um clique duplo em um arquivo de uma pasta no painel esquerdo.
+2. Arraste um arquivo para a janela, use **Arquivo > Abrir** (Ctrl+O) ou dê um clique duplo em um arquivo de uma pasta no painel esquerdo. Para começar algo novo, pressione Ctrl+N ou cole o texto copiado direto na tela vazia.
 3. Edite e use **Salvar** (Ctrl+S).
 
 ### A janela
@@ -65,7 +68,7 @@ Na versão portátil, descompacte o ZIP em qualquer lugar e execute `EditOne.exe
 | **IA** | Clique no ícone de um agente no canto superior direito para abrir uma aba de conversa |
 | **Barra de status** | Caminho · linha e coluna · sintaxe · codificação · quebras de linha. Clique na linha/coluna para ir a uma linha |
 
-Ative e desative o painel esquerdo em **Exibir > Explorador** (Ctrl+Shift+E) e arraste as bordas para mudar a largura e a altura da árvore.
+Ative e desative o painel esquerdo em **Exibir > Explorador** (Ctrl+Shift+E) e arraste as bordas para mudar a largura e a altura da árvore. Com o mouse sobre a caixa de combinação de cima, gire a roda para passar pelas unidades, pastas e servidores.
 
 ### Como…
 
@@ -132,7 +135,7 @@ Para arquivos com mais de 50 MB, você pode escolher entre **Ler o início** e *
 Execute o EditOne de novo sem arquivo para abrir uma nova janela. Arquivos abertos pelo Explorador entram como aba na janela que já está aberta.
 
 **Editar arquivos direto no servidor**
-1. Em **Arquivo > Servidores**, clique em **[Adicionar]**, preencha nome · protocolo (SSH · SFTP · FTP · FTPS) · host · porta · usuário · autenticação (senha · chave privada · interativo por teclado) · pasta inicial e clique em **[OK]**. Se deixar a senha em branco, ela será pedida ao conectar. Se tiver muitos servidores, você pode separá-los em grupos.
+1. Em **Arquivo > Servidores**, clique em **[Adicionar]**, preencha nome · protocolo (SSH · SFTP · FTP · FTPS) · host · porta · usuário · autenticação (senha · chave privada · interativo por teclado) · pasta inicial e clique em **[OK]**. Se deixar o nome em branco, o host será usado como nome; se deixar a senha em branco, ela será pedida ao conectar. Se tiver muitos servidores, você pode separá-los em grupos.
 2. Escolha esse servidor na caixa de combinação no topo do painel esquerdo; o EditOne conecta na hora e mostra a árvore de pastas.
 3. Dê um clique duplo em um arquivo para abri-lo, edite e pressione **Ctrl+S** para salvar direto no servidor. Não é preciso baixar nem enviar nada separadamente.
 
@@ -154,15 +157,21 @@ Arraste pastas ou arquivos do servidor do painel esquerdo para o Explorador do W
 1. Em **Configurações > Extensões**, clique em **[Usar]** no agente de IA que quiser usar, e ele será instalado.
 2. Com um arquivo aberto, clique no ícone do agente no canto superior direito para abrir uma aba de conversa. Na primeira vez, entre com a sua conta desse serviço.
 3. Peça algo como "adicione comentários a esta função", e a IA lê e edita o arquivo. Ela sabe qual arquivo está aberto e qual texto você selecionou, então basta dizer "este arquivo" ou "a parte selecionada". Arquivos abertos de um servidor funcionam do mesmo jeito.
-4. Abaixo da resposta aparece a lista de arquivos alterados. Clique na linha de um arquivo para ver no editor as linhas adicionadas em verde e as removidas em vermelho, e **[Reverter]** desfaz de uma vez tudo o que aquela conversa alterou.
+4. Abaixo da resposta aparece a lista de arquivos alterados. Clique na linha de um arquivo para ver no editor as linhas adicionadas em verde e as removidas em vermelho (clique de novo na mesma linha para tirar as marcas), e **[Reverter]** desfaz de uma vez tudo o que aquela conversa alterou.
 
 Com **[+]** você pode anexar arquivos ou imagens, e nas conversas recentes, no topo, pode abrir uma conversa anterior e continuá-la. Uma mensagem enviada enquanto o agente está trabalhando é enviada depois que a resposta atual terminar.
+
+**Ver o que a IA está fazendo**
+Os comandos que o agente executa e seus resultados, as alterações que ele faz (linhas adicionadas em verde, removidas em vermelho) e as imagens aparecem na conversa junto com as respostas, na ordem em que acontecem. De um conteúdo longo aparecem só algumas linhas; clique em **… mais n linhas** para abrir tudo. Ao reabrir uma conversa anterior, o trabalho feito também aparece. O uso do contexto (%) mostra o quanto a conversa cresceu; passe o mouse por cima para ver a quantidade exata.
 
 **Imprimir**
 **Arquivo > Imprimir** (Ctrl+P). Também é possível imprimir só a parte selecionada.
 
 **Modo escuro e idioma**
 Por padrão, o EditOne segue as configurações do Windows. Em **Configurações > Geral** você pode escolher o tema (Sistema · Claro · Escuro · Lavanda · Menta · Sépia · Rosa · Meia-noite · Floresta) e o idioma. A opção **Sistema** do idioma segue o formato regional do Windows.
+
+**Usar no macOS**
+Nos atalhos, pressione `⌘` no lugar de Ctrl e `⌥` no lugar de Alt: salvar é `⌘S`, e localizar e substituir em uma pasta é `⇧⌘F`. A edição de arquivos em servidores e os agentes de IA funcionam do mesmo jeito.
 
 ### Atalhos de teclado
 
@@ -203,6 +212,7 @@ Números de linha · Mostrar espaços em branco · Quebra automática de linha �
 ## Requisitos
 
 - Windows 10 ou Windows 11, **64 bits**
+- macOS 10.13 ou posterior (Apple silicon · Intel)
 - Nenhum runtime ou componente adicional é necessário.
 - Os agentes de IA são baixados no primeiro uso e precisam de conexão com a internet e de uma conta no serviço.
 

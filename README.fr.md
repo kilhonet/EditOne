@@ -1,12 +1,12 @@
 # EditOne
 
-**Un éditeur de texte gratuit pour Windows, léger et rapide, qui modifie les fichiers sur des serveurs distants et prend en charge l'IA.**
+**Un éditeur de texte gratuit pour Windows et macOS, léger et rapide, qui modifie les fichiers sur des serveurs distants et prend en charge l'IA.**
 
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · Français
 
 > Ce document est une traduction. En cas de divergence, la [version coréenne](README.ko.md) fait foi.
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2010.13%2B-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/editone?lang=fr)
 
@@ -34,24 +34,27 @@ En plus, EditOne ouvre les fichiers des serveurs SSH, SFTP, FTP et FTPS comme de
 - **Encodages** — 21 encodages dont UTF-8, UTF-16, CP949, Shift_JIS, GB18030 et Big5, avec en plus la conversion par lot des fichiers d'un dossier.
 - **Restauration du travail non enregistré** — les onglets non enregistrés au moment de fermer EditOne reviennent tels quels au prochain démarrage.
 - **Édition sur serveur distant** — ouvrez et enregistrez directement les fichiers des serveurs SSH, SFTP, FTP et FTPS. Avant d'enregistrer, EditOne vérifie si le fichier a changé sur le serveur, et sauvegarde le contenu précédent à chaque enregistrement.
-- **Agents IA** — confiez la modification de fichiers par la discussion, vérifiez ce qui a changé et annulez le tout d'un coup.
+- **Agents IA** — confiez la modification de fichiers par la discussion, suivez leur travail, vérifiez ce qui a changé et annulez le tout d'un coup.
 - **9 thèmes, 22 langues** — Clair · Sombre, plus Lavande · Menthe · Sépia · Rose · Minuit · Forêt.
 
 ## Téléchargement / Installation
 
 | Paquet | Lien |
 |---|---|
-| Installateur | [Télécharger](https://down.kilho.net/editone?lang=fr) |
-| Portable (ZIP) | [Télécharger](https://down.kilho.net/editone?lang=fr&nosetup) |
+| Installateur Windows | [Télécharger](https://down.kilho.net/editone?lang=fr) |
+| Portable Windows (ZIP) | [Télécharger](https://down.kilho.net/editone?lang=fr&nosetup) |
+| macOS (dmg) | [Télécharger](https://down.kilho.net/editone?lang=fr&mac) |
 
 Pour la version portable, décompressez le ZIP où vous voulez et lancez `EditOne.exe`. Les réglages et la liste des serveurs sont enregistrés à côté de l'exécutable, ils vous suivent donc sur une clé USB. Le menu contextuel de l'Explorateur et les associations de fichiers s'utilisent avec la version installée.
+
+Sous macOS, ouvrez le dmg et faites glisser EditOne dans le dossier Applications. Les écrans et les menus de ce document sont ceux de la version Windows.
 
 ## Utilisation
 
 ### Premiers pas
 
 1. Lancez EditOne.
-2. Déposez un fichier sur la fenêtre, utilisez **Fichier > Ouvrir** (Ctrl+O), ou double-cliquez sur un fichier dans un dossier du volet de gauche.
+2. Déposez un fichier sur la fenêtre, utilisez **Fichier > Ouvrir** (Ctrl+O), ou double-cliquez sur un fichier dans un dossier du volet de gauche. Pour commencer un nouveau texte, appuyez sur Ctrl+N ou collez directement le texte copié sur l'écran vide.
 3. Modifiez-le, puis **Enregistrer** (Ctrl+S).
 
 ### La fenêtre
@@ -65,7 +68,7 @@ Pour la version portable, décompressez le ZIP où vous voulez et lancez `EditOn
 | **IA** | Cliquez sur une icône d'agent en haut à droite pour ouvrir un onglet de discussion |
 | **Barre d'état** | Chemin · ligne et colonne · syntaxe · encodage · fins de ligne. Cliquez sur la ligne/colonne pour atteindre une ligne |
 
-Affichez ou masquez le volet de gauche avec **Affichage > Explorateur** (Ctrl+Maj+E), et faites glisser ses bordures pour changer sa largeur et la hauteur de l'arborescence.
+Affichez ou masquez le volet de gauche avec **Affichage > Explorateur** (Ctrl+Maj+E), et faites glisser ses bordures pour changer sa largeur et la hauteur de l'arborescence. Placez la souris sur la liste déroulante du haut et tournez la molette pour passer d'un lecteur, d'un dossier ou d'un serveur à l'autre.
 
 ### Comment…
 
@@ -132,7 +135,7 @@ Pour les fichiers de plus de 50 Mo, vous pouvez choisir **Lire le début** ou **
 Lancez EditOne une nouvelle fois sans fichier pour obtenir une nouvelle fenêtre. Les fichiers ouverts depuis l'Explorateur vont dans un onglet de la fenêtre déjà ouverte.
 
 **Modifier directement les fichiers d'un serveur**
-1. Dans **Fichier > Serveurs**, cliquez sur **[Ajouter]**, saisissez le nom, le **Protocole** (SSH · SFTP · FTP · FTPS), l'**Hôte**, le **Port**, l'**Utilisateur**, l'**Authentification** (**Mot de passe** · **Clé privée** · **Clavier interactif**) et le **Dossier de départ**, puis cliquez sur **[OK]**. Si vous laissez le mot de passe vide, il est demandé à la connexion. Si vous avez beaucoup de serveurs, vous pouvez les répartir en groupes.
+1. Dans **Fichier > Serveurs**, cliquez sur **[Ajouter]**, saisissez le nom, le **Protocole** (SSH · SFTP · FTP · FTPS), l'**Hôte**, le **Port**, l'**Utilisateur**, l'**Authentification** (**Mot de passe** · **Clé privée** · **Clavier interactif**) et le **Dossier de départ**, puis cliquez sur **[OK]**. Si vous laissez le nom vide, l'hôte sert de nom ; si vous laissez le mot de passe vide, il est demandé à la connexion. Si vous avez beaucoup de serveurs, vous pouvez les répartir en groupes.
 2. Choisissez ce serveur dans la liste déroulante en haut du volet de gauche : EditOne s'y connecte et affiche son arborescence.
 3. Double-cliquez sur un fichier pour l'ouvrir, modifiez-le et appuyez sur **Ctrl+S** pour l'enregistrer directement sur le serveur. Aucun téléchargement ni envoi séparé n'est nécessaire.
 
@@ -154,15 +157,21 @@ Faites glisser des dossiers ou fichiers du serveur depuis le volet de gauche ver
 1. Dans **Paramètres > Extensions**, cliquez sur **[Utiliser]** à côté de l'agent IA à utiliser : il est installé.
 2. Avec un fichier ouvert, cliquez sur l'icône de l'agent en haut à droite pour ouvrir un onglet de discussion. La première fois, connectez-vous avec le compte de ce service.
 3. Dites par exemple « ajoute des commentaires à cette fonction » : l'IA lit le fichier et le modifie. Elle connaît le fichier ouvert et le texte sélectionné, il suffit donc de dire « ce fichier » ou « la partie sélectionnée ». Les fichiers ouverts depuis un serveur se confient de la même façon.
-4. Sous la réponse, la liste des fichiers modifiés apparaît. Cliquez sur une ligne de fichier pour voir dans l'éditeur les lignes ajoutées en vert et les lignes supprimées en rouge ; **[Rétablir]** annule d'un coup tout ce que cette discussion a modifié.
+4. Sous la réponse, la liste des fichiers modifiés apparaît. Cliquez sur une ligne de fichier pour voir dans l'éditeur les lignes ajoutées en vert et les lignes supprimées en rouge (cliquez de nouveau sur la même ligne pour retirer les marques) ; **[Rétablir]** annule d'un coup tout ce que cette discussion a modifié.
 
 Avec **[+]**, vous pouvez joindre des fichiers ou des images, et ouvrir une discussion passée depuis les discussions récentes en haut pour la poursuivre. Un message envoyé pendant que l'agent travaille part une fois la réponse en cours terminée.
+
+**Voir ce que fait l'IA**
+Les commandes exécutées par l'agent et leurs résultats, ses modifications (lignes ajoutées en vert, supprimées en rouge) et les images s'affichent dans la discussion avec les réponses, dans l'ordre où elles arrivent. D'un contenu long, seules quelques lignes apparaissent ; cliquez sur **… n lignes de plus** pour tout ouvrir. Quand vous rouvrez une ancienne discussion, le travail effectué s'affiche aussi. L'utilisation du contexte (%) indique combien la discussion s'est allongée ; survolez-la pour voir la quantité exacte.
 
 **Imprimer**
 **Fichier > Imprimer** (Ctrl+P). Vous pouvez aussi n'imprimer que la sélection.
 
 **Mode sombre et langue**
 Par défaut, EditOne suit les réglages de Windows. Dans **Paramètres > Général**, vous pouvez choisir vous-même le thème (**Système** · **Clair** · **Sombre** · **Lavande** · **Menthe** · **Sépia** · **Rose** · **Minuit** · **Forêt**) et la langue. La langue **Système** suit le format régional de Windows.
+
+**L'utiliser sous macOS**
+Dans les raccourcis, utilisez `⌘` à la place de Ctrl et `⌥` à la place d'Alt : enregistrer se fait avec `⌘S`, et rechercher/remplacer dans un dossier avec `⇧⌘F`. La modification de fichiers sur un serveur et les agents IA fonctionnent de la même façon.
 
 ### Raccourcis clavier
 
@@ -203,6 +212,7 @@ Les réglages se changent dans **Paramètres** (**Outils > Paramètres**) et s'a
 ## Configuration requise
 
 - Windows 10 ou Windows 11, **64 bits**
+- macOS 10.13 ou ultérieur (Apple silicon · Intel)
 - Aucun runtime ni composant supplémentaire n'est nécessaire.
 - Les agents IA sont téléchargés à la première utilisation et nécessitent une connexion Internet et un compte auprès du service concerné.
 
