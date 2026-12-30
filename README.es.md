@@ -1,12 +1,12 @@
 # EditOne
 
-**Un editor de texto gratuito para Windows y macOS, ligero y rápido, con edición de archivos en servidores remotos e IA.**
+**Un editor de texto gratuito para Windows, macOS y Linux, ligero y rápido, con edición de archivos en servidores remotos e IA.**
 
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · Español · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)
 
 > Este documento es una traducción. Si hay alguna diferencia, prevalece la [versión en coreano](README.ko.md).
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2010.13%2B-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2012%2B%20%7C%20Linux%20x64-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/editone?lang=es)
 
@@ -44,10 +44,13 @@ Además, abre archivos de servidores SSH, SFTP, FTP y FTPS como si fueran archiv
 | Instalador para Windows | [Descargar](https://down.kilho.net/editone?lang=es) |
 | Portátil para Windows (ZIP) | [Descargar](https://down.kilho.net/editone?lang=es&nosetup) |
 | macOS (dmg) | [Descargar](https://down.kilho.net/editone?lang=es&mac) |
+| Linux (AppImage, x86_64) | [Descargar](https://down.kilho.net/editone?lang=es&linux) |
 
 Para la versión portátil, descomprime el ZIP donde quieras y ejecuta `EditOne.exe`. La configuración y la lista de servidores se guardan junto al ejecutable, así que viajan contigo en una memoria USB. El menú contextual del Explorador y las asociaciones de archivos se usan en la versión instalada.
 
 En macOS, abre el dmg y arrastra EditOne a la carpeta Aplicaciones. Las pantallas y los menús de este documento se basan en la versión para Windows.
+
+En Linux, da permiso de ejecución al AppImage descargado y ábrelo. No hay nada que instalar.
 
 ## Uso
 
@@ -173,6 +176,9 @@ Por defecto sigue la configuración de Windows. En **Configuración > General** 
 **Usarlo en macOS**
 En los atajos, pulsa `⌘` en lugar de Ctrl y `⌥` en lugar de Alt: guardar es `⌘S`, y buscar y reemplazar en una carpeta es `⇧⌘F`. La edición de archivos en servidores y los agentes de IA funcionan igual.
 
+**Usarlo en Linux**
+Los atajos son los mismos que en Windows. Abre un único archivo AppImage y edita los archivos de servidores SSH · SFTP · FTP · FTPS como si fueran locales.
+
 ### Atajos de teclado
 
 | Tecla | Acción | Tecla | Acción |
@@ -212,7 +218,8 @@ Números de línea · Mostrar espacios en blanco · Ajuste de línea · Guías d
 ## Requisitos
 
 - Windows 10 o Windows 11, **64 bits**
-- macOS 10.13 o posterior (Apple silicon · Intel)
+- macOS 12 o posterior (Apple silicon · Intel)
+- Linux de **64 bits** (x86_64): Ubuntu 22.04, Debian 12 o posterior
 - No se necesita ningún runtime ni componente adicional.
 - Los agentes de IA se descargan la primera vez que los usas y necesitan conexión a Internet y una cuenta de ese servicio.
 

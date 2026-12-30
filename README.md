@@ -1,12 +1,12 @@
 # EditOne
 
-**A light and fast free text editor for Windows and macOS, with remote server file editing and AI support.**
+**A light and fast free text editor for Windows, macOS and Linux, with remote server file editing and AI support.**
 
 English · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)
 
 > This document is a translation. If anything differs, the [Korean version](README.ko.md) is authoritative.
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2010.13%2B-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2012%2B%20%7C%20Linux%20x64-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/editone?lang=en)
 
@@ -44,10 +44,13 @@ On top of that, EditOne opens files on SSH, SFTP, FTP and FTPS servers just like
 | Windows installer | [Download](https://down.kilho.net/editone?lang=en) |
 | Windows portable (ZIP) | [Download](https://down.kilho.net/editone?lang=en&nosetup) |
 | macOS (dmg) | [Download](https://down.kilho.net/editone?lang=en&mac) |
+| Linux (AppImage, x86_64) | [Download](https://down.kilho.net/editone?lang=en&linux) |
 
 For the portable version, unzip it anywhere and run `EditOne.exe`. Settings and the server list are stored next to the program, so they travel with it on a USB drive. The Explorer context menu and file associations come with the installed version.
 
 For macOS, open the dmg and drag EditOne to the Applications folder. The screens and menus in this document are based on the Windows version.
+
+On Linux, make the downloaded AppImage executable and open it. There is nothing to install.
 
 ## Usage
 
@@ -173,6 +176,9 @@ By default EditOne follows Windows. In **Settings > General** you can choose the
 **Using it on macOS**
 In the shortcuts, press `⌘` for Ctrl and `⌥` for Alt: save is `⌘S`, and Find/Replace in Folder is `⇧⌘F`. Editing server files and AI agents work the same way.
 
+**Using it on Linux**
+The shortcuts are the same as on Windows. Open a single AppImage file and edit files on SSH · SFTP · FTP · FTPS servers just like local files.
+
 ### Keyboard shortcuts
 
 | Key | Action | Key | Action |
@@ -212,7 +218,8 @@ Line Numbers · Show Whitespace · Word Wrap · Indent Guides · Highlight Same 
 ## Requirements
 
 - Windows 10 or Windows 11, **64-bit**
-- macOS 10.13 or later (Apple silicon · Intel)
+- macOS 12 or later (Apple silicon · Intel)
+- Linux **64-bit** (x86_64) — Ubuntu 22.04, Debian 12 or later
 - No extra runtime or components to install.
 - AI agents are downloaded the first time you use them and need an internet connection and an account with that service.
 

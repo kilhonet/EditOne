@@ -1,12 +1,12 @@
 # EditOne
 
-**リモートサーバーのファイル編集と AI に対応した、軽くて速い Windows · macOS 用の無料テキストエディター。**
+**リモートサーバーのファイル編集と AI に対応した、軽くて速い Windows · macOS · Linux 用の無料テキストエディター。**
 
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · 日本語 · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)
 
 > この文書は翻訳版です。内容に相違がある場合は[韓国語版](README.ko.md)が優先されます。
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2010.13%2B-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2012%2B%20%7C%20Linux%20x64-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/editone?lang=ja)
 
@@ -44,10 +44,13 @@ EditOne は、軽くてすばやく起動するテキストエディターです
 | Windows インストーラー | [ダウンロード](https://down.kilho.net/editone?lang=ja) |
 | Windows ポータブル (ZIP) | [ダウンロード](https://down.kilho.net/editone?lang=ja&nosetup) |
 | macOS (dmg) | [ダウンロード](https://down.kilho.net/editone?lang=ja&mac) |
+| Linux (AppImage, x86_64) | [ダウンロード](https://down.kilho.net/editone?lang=ja&linux) |
 
 ポータブル版は、ZIP を好きな場所に解凍して `EditOne.exe` を実行するだけです。設定とサーバー一覧は実行ファイルの隣に保存されるので、USB メモリーに入れて持ち歩いてもそのまま付いてきます。エクスプローラーの右クリックメニューとファイルの関連付けはインストール版で使えます。
 
 macOS 版は dmg を開き、EditOne を「アプリケーション」フォルダーにドラッグします。この文書の画面とメニューは Windows 版を基準にしています。
+
+Linux 版は、ダウンロードした AppImage ファイルに実行権限を付けて開きます。インストールは不要です。
 
 ## 使い方
 
@@ -173,6 +176,9 @@ AI が実行したコマンドとその結果、変更した内容（追加し�
 **macOS で使うとき**
 ショートカットの Ctrl は `⌘`、Alt は `⌥` に置き換えて押します。保存は `⌘S`、フォルダーから検索/置換は `⇧⌘F` です。サーバーのファイル編集と AI エージェントも同じように使えます。
 
+**Linux で使うとき**
+ショートカットは Windows と同じです。AppImage ファイルを 1 つ開くだけで、SSH · SFTP · FTP · FTPS サーバーのファイルも PC のファイルと同じように編集できます。
+
 ### ショートカットキー
 
 | キー | 役割 | キー | 役割 |
@@ -212,7 +218,8 @@ AI が実行したコマンドとその結果、変更した内容（追加し�
 ## 動作環境
 
 - Windows 10 または Windows 11、**64 ビット**
-- macOS 10.13 以降（Apple シリコン · Intel）
+- macOS 12 以降（Apple シリコン · Intel）
+- Linux **64 ビット**（x86_64）— Ubuntu 22.04 · Debian 12 以降
 - 追加のランタイムやコンポーネントのインストールは不要です。
 - AI エージェントは初めて使うときにダウンロードされ、インターネット接続とそのサービスのアカウントが必要です。
 

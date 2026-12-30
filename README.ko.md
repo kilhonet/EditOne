@@ -1,10 +1,10 @@
 # 에디트원
 
-**원격 서버 파일 편집과 AI를 지원하는 가볍고 빠른 Windows · macOS 용 무료 텍스트 편집기.**
+**원격 서버 파일 편집과 AI를 지원하는 가볍고 빠른 Windows · macOS · Linux 용 무료 텍스트 편집기.**
 
 [English](README.md) · 한국어 · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2010.13%2B-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2012%2B%20%7C%20Linux%20x64-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/editone?lang=ko)
 
@@ -42,10 +42,13 @@
 | Windows 설치 파일 | [다운로드](https://down.kilho.net/editone?lang=ko) |
 | Windows 무설치 (ZIP) | [다운로드](https://down.kilho.net/editone?lang=ko&nosetup) |
 | macOS (dmg) | [다운로드](https://down.kilho.net/editone?lang=ko&mac) |
+| Linux (AppImage, x86_64) | [다운로드](https://down.kilho.net/editone?lang=ko&linux) |
 
 무설치판은 ZIP 을 원하는 곳에 풀고 `EditOne.exe` 를 실행하면 됩니다. 설정과 서버 목록이 실행 파일 옆에 저장되므로 USB 메모리에 담아 다녀도 그대로 따라갑니다. 탐색기 우클릭 메뉴와 파일 연결은 설치판에서 씁니다.
 
 macOS 는 dmg 를 열어 EditOne 을 응용 프로그램 폴더로 끌어다 놓습니다. 이 문서의 화면과 메뉴는 Windows 판을 기준으로 합니다.
+
+Linux 는 받은 AppImage 파일에 실행 권한을 준 뒤 엽니다. 설치할 것은 없습니다.
 
 ## 사용법
 
@@ -171,6 +174,9 @@ AI 가 실행한 명령과 그 결과, 고친 글(더한 줄 초록 · 지운 �
 **macOS 에서 쓸 때**
 단축키의 Ctrl 은 `⌘`, Alt 는 `⌥` 로 바꿔 누릅니다. 저장은 `⌘S`, 폴더에서 찾기·바꾸기는 `⇧⌘F` 입니다. 서버 파일 편집과 AI 에이전트도 똑같이 쓸 수 있습니다.
 
+**Linux 에서 쓸 때**
+단축키는 Windows 와 같습니다. AppImage 파일 하나를 열어 SSH · SFTP · FTP · FTPS 서버의 파일도 PC 파일처럼 편집합니다.
+
 ### 단축키
 
 | 키 | 하는 일 | 키 | 하는 일 |
@@ -210,7 +216,8 @@ AI 가 실행한 명령과 그 결과, 고친 글(더한 줄 초록 · 지운 �
 ## 요구 사항
 
 - Windows 10 또는 Windows 11, **64비트**
-- macOS 10.13 이상 (Apple Silicon · Intel)
+- macOS 12 이상 (Apple Silicon · Intel)
+- Linux **64비트** (x86_64) — Ubuntu 22.04 · Debian 12 이상
 - 별도 런타임이나 구성 요소 설치는 필요 없습니다.
 - AI 에이전트는 처음 사용할 때 내려받으며, 인터넷 연결과 그 서비스의 계정이 필요합니다.
 

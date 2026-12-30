@@ -1,12 +1,12 @@
 # EditOne
 
-**支持远程服务器文件编辑与 AI 的轻巧快速的 Windows · macOS 免费文本编辑器。**
+**支持远程服务器文件编辑与 AI 的轻巧快速的 Windows · macOS · Linux 免费文本编辑器。**
 
 [English](README.md) · [한국어](README.ko.md) · 简体中文 · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)
 
 > 本文档为翻译版本。如内容有出入，以[韩文版](README.ko.md)为准。
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2010.13%2B-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2012%2B%20%7C%20Linux%20x64-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/editone?lang=zh)
 
@@ -44,10 +44,13 @@ EditOne 是一款轻巧、启动迅速的文本编辑器。你可以用标签页
 | Windows 安装包 | [下载](https://down.kilho.net/editone?lang=zh) |
 | Windows 便携版 (ZIP) | [下载](https://down.kilho.net/editone?lang=zh&nosetup) |
 | macOS (dmg) | [下载](https://down.kilho.net/editone?lang=zh&mac) |
+| Linux (AppImage, x86_64) | [下载](https://down.kilho.net/editone?lang=zh&linux) |
 
 便携版只需把 ZIP 解压到任意位置，运行 `EditOne.exe` 即可。设置和服务器列表保存在可执行文件旁，放进 U 盘随身携带时也会一起带走。资源管理器右键菜单和文件关联需使用安装版。
 
 macOS 版请打开 dmg，把 EditOne 拖到“应用程序”文件夹。本文档中的界面和菜单以 Windows 版为准。
+
+Linux 版请为下载的 AppImage 文件添加执行权限后打开，无需安装。
 
 ## 使用方法
 
@@ -173,6 +176,9 @@ AI 执行的命令及其结果、修改的内容（添加的行为绿色 · 删�
 **在 macOS 上使用**
 快捷键中的 Ctrl 换成 `⌘`，Alt 换成 `⌥`。保存是 `⌘S`，在文件夹中查找/替换是 `⇧⌘F`。编辑服务器文件和 AI 代理的用法也完全相同。
 
+**在 Linux 上使用**
+快捷键与 Windows 相同。只需打开一个 AppImage 文件，就能像编辑本机文件一样编辑 SSH · SFTP · FTP · FTPS 服务器上的文件。
+
 ### 快捷键
 
 | 按键 | 作用 | 按键 | 作用 |
@@ -212,7 +218,8 @@ AI 执行的命令及其结果、修改的内容（添加的行为绿色 · 删�
 ## 系统要求
 
 - Windows 10 或 Windows 11，**64 位**
-- macOS 10.13 或更高版本（Apple 芯片 · Intel）
+- macOS 12 或更高版本（Apple 芯片 · Intel）
+- Linux **64 位**（x86_64）— Ubuntu 22.04、Debian 12 或更高版本
 - 无需安装额外的运行库或组件。
 - AI 代理在首次使用时下载，需要联网以及该服务的账户。
 

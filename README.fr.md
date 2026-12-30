@@ -1,12 +1,12 @@
 # EditOne
 
-**Un éditeur de texte gratuit pour Windows et macOS, léger et rapide, qui modifie les fichiers sur des serveurs distants et prend en charge l'IA.**
+**Un éditeur de texte gratuit pour Windows, macOS et Linux, léger et rapide, qui modifie les fichiers sur des serveurs distants et prend en charge l'IA.**
 
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · Français
 
 > Ce document est une traduction. En cas de divergence, la [version coréenne](README.ko.md) fait foi.
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2010.13%2B-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2012%2B%20%7C%20Linux%20x64-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/editone?lang=fr)
 
@@ -44,10 +44,13 @@ En plus, EditOne ouvre les fichiers des serveurs SSH, SFTP, FTP et FTPS comme de
 | Installateur Windows | [Télécharger](https://down.kilho.net/editone?lang=fr) |
 | Portable Windows (ZIP) | [Télécharger](https://down.kilho.net/editone?lang=fr&nosetup) |
 | macOS (dmg) | [Télécharger](https://down.kilho.net/editone?lang=fr&mac) |
+| Linux (AppImage, x86_64) | [Télécharger](https://down.kilho.net/editone?lang=fr&linux) |
 
 Pour la version portable, décompressez le ZIP où vous voulez et lancez `EditOne.exe`. Les réglages et la liste des serveurs sont enregistrés à côté de l'exécutable, ils vous suivent donc sur une clé USB. Le menu contextuel de l'Explorateur et les associations de fichiers s'utilisent avec la version installée.
 
 Sous macOS, ouvrez le dmg et faites glisser EditOne dans le dossier Applications. Les écrans et les menus de ce document sont ceux de la version Windows.
+
+Sous Linux, rendez exécutable le fichier AppImage téléchargé, puis ouvrez-le. Il n'y a rien à installer.
 
 ## Utilisation
 
@@ -173,6 +176,9 @@ Par défaut, EditOne suit les réglages de Windows. Dans **Paramètres > Génér
 **L'utiliser sous macOS**
 Dans les raccourcis, utilisez `⌘` à la place de Ctrl et `⌥` à la place d'Alt : enregistrer se fait avec `⌘S`, et rechercher/remplacer dans un dossier avec `⇧⌘F`. La modification de fichiers sur un serveur et les agents IA fonctionnent de la même façon.
 
+**L'utiliser sous Linux**
+Les raccourcis sont les mêmes que sous Windows. Ouvrez un seul fichier AppImage et modifiez les fichiers des serveurs SSH · SFTP · FTP · FTPS comme des fichiers locaux.
+
 ### Raccourcis clavier
 
 | Touche | Action | Touche | Action |
@@ -212,7 +218,8 @@ Les réglages se changent dans **Paramètres** (**Outils > Paramètres**) et s'a
 ## Configuration requise
 
 - Windows 10 ou Windows 11, **64 bits**
-- macOS 10.13 ou ultérieur (Apple silicon · Intel)
+- macOS 12 ou ultérieur (Apple silicon · Intel)
+- Linux **64 bits** (x86_64) : Ubuntu 22.04, Debian 12 ou ultérieur
 - Aucun runtime ni composant supplémentaire n'est nécessaire.
 - Les agents IA sont téléchargés à la première utilisation et nécessitent une connexion Internet et un compte auprès du service concerné.
 
