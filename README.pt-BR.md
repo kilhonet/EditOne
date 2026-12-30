@@ -1,239 +1,341 @@
 # EditOne
 
-**Um editor de texto gratuito para Windows, macOS e Linux, leve e rápido, com edição de arquivos em servidores remotos e suporte a IA.**
+**Um editor de texto grátis para Windows, macOS e Linux que abre tão leve quanto o Bloco de Notas e edita arquivos direto no seu servidor.**
 
-[English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · Português (Brasil) · [Français](README.fr.md)
+> Este documento é uma tradução. Em caso de diferença, vale a [versão em coreano](README.ko.md).
 
-> Este documento é uma tradução. Em caso de divergência, prevalece a [versão em coreano](README.ko.md).
+<!-- languages -->
+<p>
+<a href="README.md"><img src="assets/languages/en.svg" width="66" height="20" alt="English"></a>
+<a href="README.ko.md"><img src="assets/languages/ko.svg" width="66" height="20" alt="한국어"></a>
+<a href="README.zh-CN.md"><img src="assets/languages/zh-CN.svg" width="66" height="20" alt="简体中文"></a>
+<a href="README.zh-TW.md"><img src="assets/languages/zh-TW.svg" width="66" height="20" alt="繁體中文"></a>
+<a href="README.ja.md"><img src="assets/languages/ja.svg" width="66" height="20" alt="日本語"></a>
+<a href="README.de.md"><img src="assets/languages/de.svg" width="66" height="20" alt="Deutsch"></a>
+<a href="README.fr.md"><img src="assets/languages/fr.svg" width="66" height="20" alt="Français"></a>
+<a href="README.es.md"><img src="assets/languages/es.svg" width="66" height="20" alt="Español"></a>
+<picture><img src="assets/languages/pt-BR-active.svg" width="66" height="20" alt="Português (Brasil)"></picture>
+<a href="README.it.md"><img src="assets/languages/it.svg" width="66" height="20" alt="Italiano"></a>
+<a href="README.nl.md"><img src="assets/languages/nl.svg" width="66" height="20" alt="Nederlands"></a>
+<a href="README.sv.md"><img src="assets/languages/sv.svg" width="66" height="20" alt="Svenska"></a>
+<a href="README.nb.md"><img src="assets/languages/nb.svg" width="66" height="20" alt="Norsk"></a>
+<a href="README.da.md"><img src="assets/languages/da.svg" width="66" height="20" alt="Dansk"></a>
+</p>
+<!-- /languages -->
 
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64%20%7C%20macOS%2012%2B%20%7C%20Linux%20x64-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/editone?lang=pt)
 
-![Captura de tela do EditOne](images/editone-en.png)
+![EditOne com pastas e arquivos à esquerda, o editor no meio e uma aba de conversa com a IA à direita](images/editone-en.png)
 
 ## Visão geral
 
-O EditOne é um editor de texto leve que abre rápido. Mantenha código-fonte, arquivos de configuração, logs e anotações abertos em abas e use, em uma única janela, recursos de edição como realce de sintaxe, dobramento de código, múltiplos cursores, seleção em coluna, divisão da tela e comparação, junto com ferramentas como localizar na pasta, macros, snippets e conversão de codificação.
+O Bloco de Notas é leve, mas deixa a desejar assim que o trabalho cresce um pouco. Já um ambiente de desenvolvimento é pesado demais para abrir só para mudar uma linha. O EditOne é um **editor de texto grátis** que preenche esse espaço: abre rápido e mantém suas anotações, arquivos de configuração, código-fonte e logs em abas, tudo em uma única janela.
 
-Navegue pelas pastas do seu PC no painel esquerdo e abra arquivos por ali, ou abra-os direto pelo menu de contexto do Explorador ou pelas associações de arquivo.
+Edite muitas linhas de uma vez, localize e substitua em vários arquivos e recupere textos com caracteres estranhos. Use-o como **alternativa ao Bloco de Notas**, como **editor de código** com realce de sintaxe ou para ler arquivos de log com dezenas de megabytes.
 
-Além disso, o EditOne abre arquivos de servidores SSH, SFTP, FTP e FTPS como se fossem arquivos do seu PC e os salva direto com Ctrl+S, e você pode conversar com um agente de IA e pedir que ele edite seus arquivos.
+Com os arquivos de um servidor é a mesma coisa. Conecte-se por SSH, SFTP, FTP ou FTPS, abra um arquivo, pressione `Ctrl+S` e ele é salvo direto no servidor. Chega de baixar, editar e enviar de novo. E, quando bater a preguiça de editar à mão, diga a um agente de IA o que você quer e reverta se não gostar do resultado.
 
-## Recursos
+## Principais recursos
 
-- **Realce de sintaxe** — C/C++, C#, Java, JavaScript, TypeScript, Go, Rust, Python, PHP, HTML, XML, CSS, JSON, SQL, Shell, Batch, PowerShell, Markdown, INI, TOML, YAML, Makefile, Diff, Lua, Perl, Ruby, Pascal, Visual Basic. Escolhido automaticamente pela extensão.
-- **Ajudas de edição** — dobramento de código, guias de recuo, realce da mesma palavra, recuo automático, alternar comentário.
-- **Múltiplos cursores e seleção em coluna** — Ctrl+clique para digitar em vários lugares ao mesmo tempo, Alt+arrastar para selecionar um retângulo.
-- **Divisão da tela** — divida em esquerda/direita ou superior/inferior para ver dois arquivos juntos.
-- **Comparação** — compare o que você está editando lado a lado com o arquivo salvo.
-- **Localizar/substituir na pasta** — expressões regulares, tipos de arquivo, subpastas, seguir `.gitignore`.
-- **Ferramentas de linhas · Conversão** — classificação, remoção de linhas duplicadas, maiúsculas/minúsculas, camelCase · snake_case, escape de Base64, URL, HTML e JSON, tempo Unix, hashes MD5 · SHA.
-- **Macros · Histórico da área de transferência · Snippets** — grave teclas e repita, cole algo que você copiou antes, insira textos frequentes com uma abreviação.
-- **Visualização do Markdown · Formatar documento · Verificar sintaxe** — formata JSON · XML, verifica a sintaxe de JSON · XML · PHP · JavaScript · CSS · HTML · Python.
-- **Codificações** — 21 codificações, incluindo UTF-8, UTF-16, CP949, Shift_JIS, GB18030 e Big5, além da conversão em lote dos arquivos de uma pasta.
-- **Recuperação do que não foi salvo** — abas fechadas sem salvar voltam como estavam na próxima vez que você abrir o programa.
-- **Edição em servidores remotos** — abra e salve arquivos direto em servidores SSH, SFTP, FTP e FTPS. Antes de salvar, o EditOne verifica se o arquivo mudou no servidor e, a cada salvamento, faz backup do conteúdo anterior.
-- **Agentes de IA** — peça pelo chat que um agente edite arquivos, acompanhe o trabalho, veja o que ele alterou e reverta tudo de uma vez.
+- **Realce de sintaxe** — C/C++, C#, Java, JavaScript, TypeScript, Go, Rust, Python, PHP, HTML, XML, CSS, JSON, SQL, Shell, Batch, PowerShell, Markdown, INI, TOML, YAML, Makefile, Diff, Lua, Perl, Ruby, Pascal, Visual Basic. Escolhido automaticamente pela extensão do arquivo.
+- **Editar muitas linhas de uma vez** — Digite em vários lugares com múltiplos cursores ou selecione um retângulo para pegar uma única coluna.
+- **Localizar e substituir em uma pasta** — Localize e substitua texto em muitos arquivos de uma só vez. Escolha expressões regulares, tipos de arquivo, subpastas e se o `.gitignore` deve ser seguido.
+- **Tela dividida** — Divida em esquerda/direita ou em cima/embaixo para ver dois arquivos juntos.
+- **Comparação** — Coloque o que você está editando ao lado do arquivo salvo, com as diferenças marcadas.
+- **Ajudas de edição** — Dobramento de código, guias de recuo, realce da mesma palavra, recuo automático, ativar e desativar comentários.
+- **Ferramentas de linhas e conversões** — Ordenar linhas, remover linhas duplicadas, trocar maiúsculas e minúsculas, camelCase · snake_case, escape de Base64, URL, HTML e JSON, tempo Unix, hashes MD5 · SHA.
+- **Macros, histórico da área de transferência, snippets** — Grave o que você digita e repita, cole algo que copiou antes e digite uma abreviação para inserir textos que usa sempre.
+- **Visualização do Markdown** — Mostra o resultado ao lado do texto enquanto você digita.
+- **Formatar documentos, verificar a sintaxe** — Arrume JSON · XML e encontre erros de sintaxe em JSON · XML · PHP · JavaScript · CSS · HTML · Python.
+- **Codificações** — São 21, incluindo UTF-8, UTF-16, CP949, Shift_JIS, GB18030 e Big5. Também dá para converter de uma vez todos os arquivos de uma pasta.
+- **Recupera o que você estava escrevendo** — Se o PC desligar de repente, como em uma queda de energia, o texto não salvo volta na próxima vez que você abrir o EditOne. As abas que estavam abertas também são reabertas.
+- **Editar arquivos em um servidor** — SSH, SFTP, FTP, FTPS. Antes de salvar, o EditOne verifica se outra pessoa alterou o arquivo, e cada salvamento faz backup do conteúdo anterior.
+- **Agentes de IA** — Peça alterações com suas próprias palavras, veja em cores o que mudou e reverta tudo de uma vez.
 - **9 temas, 22 idiomas** — Claro · Escuro e também Lavanda · Menta · Sépia · Rosa · Meia-noite · Floresta.
 
 ## Download / Instalação
 
-| Pacote | Link |
+| Tipo | Link |
 |---|---|
 | Instalador para Windows | [Baixar](https://down.kilho.net/editone?lang=pt) |
-| Portátil para Windows (ZIP) | [Baixar](https://down.kilho.net/editone?lang=pt&nosetup) |
+| Versão portátil para Windows (ZIP) | [Baixar](https://down.kilho.net/editone?lang=pt&nosetup) |
 | macOS (dmg) | [Baixar](https://down.kilho.net/editone?lang=pt&mac) |
 | Linux (AppImage, x86_64) | [Baixar](https://down.kilho.net/editone?lang=pt&linux) |
 
-Na versão portátil, descompacte o ZIP em qualquer lugar e execute `EditOne.exe`. As configurações e a lista de servidores ficam ao lado do executável, então acompanham você em um pen drive. O menu de contexto do Explorador e as associações de arquivo são usados na versão instalada.
+- **Windows** — Na versão portátil, descompacte o ZIP em qualquer lugar e execute `EditOne.exe`. As configurações e a lista de servidores ficam ao lado do programa, então vão junto com você no pen drive. O menu de contexto e as associações de arquivo fazem parte da versão instalada.
+- **macOS** — Abra o dmg e arraste o EditOne para a pasta Aplicativos.
+- **Linux** — Dê permissão de execução ao AppImage baixado e abra-o. Não há nada para instalar.
 
-No macOS, abra o dmg e arraste o EditOne para a pasta Aplicativos. As telas e os menus deste documento se baseiam na versão para Windows.
-
-No Linux, dê permissão de execução ao AppImage baixado e abra-o. Não há nada para instalar.
+As telas e os menus deste documento são da versão para Windows.
 
 ## Como usar
 
+Neste documento, o **Explorador** é a lista de pastas e arquivos do lado esquerdo do EditOne; o que vem com o Windows é chamado de "Explorador de Arquivos do Windows". Um **painel** é uma parte de uma janela dividida, com sua própria fileira de abas.
+
 ### Primeiros passos
 
-1. Abra o EditOne.
-2. Arraste um arquivo para a janela, use **Arquivo > Abrir** (Ctrl+O) ou dê um clique duplo em um arquivo de uma pasta no painel esquerdo. Para começar algo novo, pressione Ctrl+N ou cole o texto copiado direto na tela vazia.
-3. Edite e use **Salvar** (Ctrl+S).
+**1. Abra um arquivo, edite e salve**
+
+![EditOne depois de escolher uma unidade e uma pasta no Explorador e dar um clique duplo em index.php para editá-lo](images/open-pt-BR.webp)
+
+Escolha uma unidade na lista no topo do Explorador (1 na imagem), clique em uma pasta (2) e dê um clique duplo em um arquivo na lista de baixo (3). Faça suas alterações (4) e pressione `Ctrl+S` para salvar. Uma aba com alterações não salvas tem um ponto azul.
+
+Você também pode soltar um arquivo na janela ou pressionar `Ctrl+O`. Para começar algo novo, pressione `Ctrl+N`. Na tela vazia, basta colar um texto copiado e ele vira um novo documento.
+
+**2. Adicione um servidor**
+
+![Janela Servidores: clique em Adicionar, host e pasta inicial preenchidos e clique em OK](images/server-pt-BR.webp)
+
+Você só precisa disso se edita arquivos em um servidor. Em **Arquivo > Servidores**, clique em **Adicionar** (1) e preencha o protocolo, o host, o usuário e a autenticação (2). Se você informar uma pasta inicial, ela aparece primeiro ao conectar (3). Clique em **OK** para salvar (4). Deixe a senha em branco para que ela seja pedida ao conectar.
+
+**3. Abra e edite um arquivo do servidor**
+
+![EditOne com o servidor web escolhido no Explorador e config.php aberto, com o nome do servidor e o caminho na barra de status](images/remote-pt-BR.webp)
+
+Escolha o servidor na lista no topo do Explorador e o EditOne conecta na hora (1). Dê um clique duplo em um arquivo para abri-lo (2), edite (3) e pressione `Ctrl+S` para salvá-lo no servidor. A barra de status, embaixo, mostra em qual servidor o arquivo está (4).
 
 ### A janela
 
-| Área | O que faz |
-|---|---|
-| **Menu** | Arquivo · Editar · Pesquisar · Exibir · Documento · Ferramentas. Fica dentro da barra de título |
-| **Painel esquerdo** | Escolha uma unidade, pasta ou servidor na caixa de combinação de cima e abra arquivos pela árvore de pastas e pela lista de arquivos. A caixa de baixo filtra por tipo de arquivo |
-| **Abas** | Uma por arquivo aberto. Arraste para reordenar, clique com o botão do meio para fechar e use o botão direito para Fechar outras e mais |
-| **Editor** | Números de linha · margem de dobramento · texto |
-| **IA** | Clique no ícone de um agente no canto superior direito para abrir uma aba de conversa |
-| **Barra de status** | Caminho · linha e coluna · sintaxe · codificação · quebras de linha. Clique na linha/coluna para ir a uma linha |
+![Janela do EditOne numerada: menu, Explorador, abas, editor, ícone de agente, aba de conversa e barra de status](images/screen-pt-BR.webp)
 
-Ative e desative o painel esquerdo em **Exibir > Explorador** (Ctrl+Shift+E) e arraste as bordas para mudar a largura e a altura da árvore. Com o mouse sobre a caixa de combinação de cima, gire a roda para passar pelas unidades, pastas e servidores.
+| N.º | Nome | O que faz |
+|---|---|---|
+| 1 | Menu | Arquivo · Editar · Pesquisar · Exibir · Documento · Ferramentas |
+| 2 | Local | Escolha uma unidade, biblioteca ou servidor. Passe o mouse por cima e gire a roda para ir de um a outro. A seta redonda ao lado atualiza a lista |
+| 3 | Pastas | Clique em uma para listar os arquivos dela embaixo. Clique com o botão direito para Novo arquivo, Nova pasta, Renomear e Localizar nesta pasta |
+| 4 | Lista de arquivos | Clique duplo para abrir. A lista bem embaixo filtra por tipo de arquivo |
+| 5 | Abas | Arraste para mudar a ordem, clique com o botão do meio para fechar. Clique com o botão direito para Fechar outras e mais |
+| 6 | Editor | Números de linha e texto. Passe o mouse à direita dos números de linha para ver os marcadores de dobramento |
+| 7 | Ícone de agente | Clique para abrir uma aba de conversa onde você fala com a IA |
+| 8 | Aba de conversa | Reúne a conversa e os arquivos que a IA alterou. Digite na caixa de baixo |
+| 9 | Barra de status | Caminho · linha e coluna · sintaxe · codificação · quebras de linha. Clique na linha e coluna para ir a uma linha |
 
-### Como…
+`Ctrl+Shift+E` mostra e oculta o Explorador. Arraste as bordas para mudar a largura e a altura.
 
-**Editar direto do Explorador**
-Na versão instalada, clique com o botão direito em um arquivo para **Editar com EditOne**, ou em uma pasta para **Abrir no EditOne**. Ao abrir uma pasta, o painel esquerdo mostra essa pasta. Se as opções não aparecerem, ative **Usar menu de contexto** em **Configurações > Geral**. No Windows 11 elas aparecem no menu principal.
-
-**Abrir arquivos de texto no EditOne com clique duplo**
-Marque as extensões em **Configurações > Associações** (txt · log · md · ini · json · xml · yaml · html · css · php · py · c · cpp · java · go · rs · sh e outras). Se outro programa já usa uma extensão, aparece **[Não aplicado]**; clique nele para abrir o seletor de aplicativos padrão do Windows e mudar para o EditOne.
-
-**Alterar vários lugares de uma vez**
-- Use **Ctrl+clique** para colocar vários cursores; o que você digitar entra em todos eles.
-- Selecione uma palavra e pressione **Ctrl+Shift+D** para selecionar mais uma ocorrência a cada vez; **Alt+F3** seleciona todas as ocorrências do documento.
-- Use **Alt+arrastar**, ou ative **Editar > Modo de seleção em coluna** (Alt+C) e arraste, para selecionar um retângulo. Útil para excluir ou copiar só uma coluna de texto alinhado como uma tabela.
-
-**Mover, duplicar e organizar linhas**
-**Alt+seta para cima ou para baixo** move linhas, **Ctrl+D** duplica e **Ctrl+Shift+L** exclui a linha. **Editar > Ferramentas de linhas** tem Classificar linhas · Classificar linhas em ordem decrescente · Remover linhas duplicadas · Remover espaços no final das linhas · Adicionar prefixo/sufixo às linhas. Prático para colocar aspas ou vírgulas em cada linha e montar uma lista.
-
-**Converter texto · codificar · hash**
-Selecione o texto e escolha em **Editar > Converter**: MAIÚSCULAS (Ctrl+Shift+U) · minúsculas (Ctrl+U) · camelCase · snake_case · kebab-case, escape e remoção de escape de Base64 · URL · HTML · Unicode · JSON, conversão entre tempo Unix e data, hashes MD5 · SHA-1 · SHA-256 · SHA-512.
-
-**Localizar e substituir em todo o projeto**
-Em **Pesquisar > Localizar/substituir na pasta** (Ctrl+Shift+F), digite o texto, a pasta e os tipos de arquivo (como `*.php;*.js`). Você pode escolher Diferenciar maiúsculas/minúsculas · Palavra inteira · Expressão regular · Incluir subpastas · Seguir .gitignore. Clique em uma linha do resultado para ir até ela. **[Substituir tudo]** mostra primeiro quantas ocorrências serão alteradas e pergunta. Arquivos abertos em abas são alterados dentro da aba e não são salvos, então você pode conferir antes de salvar. Também dá para começar direto clicando com o botão direito em uma pasta no painel esquerdo > **Localizar nesta pasta**.
-
-**Localizar em todas as abas abertas**
-Ative **[Todas as abas]** na barra de localizar (Ctrl+F) para localizar e substituir em todas as abas abertas.
-
-**Ver dois arquivos lado a lado**
-**Exibir > Dividir esquerda/direita** (Ctrl+\\) ou **Dividir superior/inferior**. Cada painel tem sua própria fileira de abas, e **F6** vai para o outro painel. **Mover guia para o outro painel** envia a aba atual para o outro lado.
-
-**Ver o que você alterou**
-**Ferramentas > Comparar com arquivo salvo** mostra o conteúdo atual e o arquivo salvo lado a lado, com as linhas diferentes marcadas. **F8 / Shift+F8** vai para a próxima / anterior diferença.
-
-**Recolher código longo**
-Passe o mouse na margem de dobramento, à direita dos números de linha, para ver os marcadores. Clique em um para recolher aquele bloco; **Ctrl+Shift+[** recolhe tudo e **Ctrl+Shift+]** expande tudo. **Ctrl+/** alterna o comentário das linhas selecionadas.
-
-**Repetir a mesma tarefa várias vezes**
-Clique em **Ferramentas > Macro > Gravar macro** (Ctrl+Shift+R), faça a tarefa uma vez pelo teclado e clique de novo para encerrar a gravação. **Executar macro** (Ctrl+Shift+P) a repete, e **Executar macro várias vezes** a executa de uma vez o número de vezes que você definir.
-
-**Colar de novo algo que você copiou antes**
-**Editar > Colar do histórico da área de transferência** (Ctrl+Alt+V) lista o que você copiou recentemente. Escolha pelo número ou com um clique.
-
-**Inserir textos frequentes rapidamente (snippets)**
-Em **Ferramentas > Editar snippets**, escreva uma abreviação e o texto a inserir. No editor, digite a abreviação e pressione **Tab**, ou escolha na lista com **Ctrl+J**. Você pode ter snippets diferentes para cada sintaxe.
-
-**Escrever um README vendo o resultado**
-Em um arquivo Markdown, ative **Exibir > Visualização do Markdown** (Ctrl+Shift+V) para ver ao lado uma visualização que muda conforme você digita.
-
-**Deixar legível um JSON de uma linha só**
-**Ferramentas > Formatar documento** (Alt+Shift+F) recua e organiza JSON · XML. **Ferramentas > Verificar sintaxe** encontra erros de sintaxe em JSON · XML · PHP · JavaScript · CSS · HTML · Python e informa a linha e a coluna.
-
-**Quando o texto aparece com caracteres estranhos**
-Em **Documento > Reabrir com codificação**, escolha CP949 · Shift_JIS · GB18030 · Big5 · Windows-1252 e outras para ler o arquivo de novo nessa codificação. A codificação e as quebras de linha (CRLF · LF) usadas ao salvar são alteradas em **Documento > Codificação ao salvar** e **Quebras de linha**. A barra de status mostra os valores atuais.
-
-**Converter de uma vez a codificação dos arquivos de uma pasta**
-Em **Ferramentas > Converter codificação na pasta**, escolha a pasta, os tipos de arquivo, a codificação de destino e as quebras de linha e clique em **[Visualizar]** para ver os arquivos que serão convertidos e os que já correspondem. Para ter segurança, deixe **Manter os originais como .bak** ativado e clique em **[Aplicar]**.
-
-**Fechei uma aba sem querer**
-**Arquivo > Reabrir aba fechada** (Ctrl+Shift+T). Abas que ficaram sem salvar quando você fechou o EditOne voltam com o conteúdo na próxima vez que você abrir o programa. Para não reabrir as abas anteriores ao iniciar, desative **Continuar a última sessão ao iniciar** em **Configurações > Geral**.
-
-**Abrir um arquivo de log muito grande**
-Para arquivos com mais de 50 MB, você pode escolher entre **Ler o início** e **Ler tudo**. Ler só o início abre rápido, em uma aba somente leitura.
-
-**Abrir mais uma janela**
-Execute o EditOne de novo sem arquivo para abrir uma nova janela. Arquivos abertos pelo Explorador entram como aba na janela que já está aberta.
-
-**Editar arquivos direto no servidor**
-1. Em **Arquivo > Servidores**, clique em **[Adicionar]**, preencha nome · protocolo (SSH · SFTP · FTP · FTPS) · host · porta · usuário · autenticação (senha · chave privada · interativo por teclado) · pasta inicial e clique em **[OK]**. Se deixar o nome em branco, o host será usado como nome; se deixar a senha em branco, ela será pedida ao conectar. Se tiver muitos servidores, você pode separá-los em grupos.
-2. Escolha esse servidor na caixa de combinação no topo do painel esquerdo; o EditOne conecta na hora e mostra a árvore de pastas.
-3. Dê um clique duplo em um arquivo para abri-lo, edite e pressione **Ctrl+S** para salvar direto no servidor. Não é preciso baixar nem enviar nada separadamente.
-
-Se você souber o caminho, use **Arquivo > Abertura rápida remota** (Ctrl+Shift+O) e digite `servidor:caminho` (ex.: `web:/var/www/index.php`) para abrir direto.
-
-**Quando outra pessoa alterou o mesmo arquivo no servidor**
-Antes de salvar, o EditOne verifica se o arquivo no servidor mudou depois que você o abriu. Se mudou, você escolhe entre **[Substituir]** e **[Comparar com servidor]**, o que evita sobrescrever sem saber as alterações de outra pessoa. Se o arquivo no servidor mudou enquanto você estava em outra janela, ao voltar aparece **[Recarregar]** na barra de aviso.
-
-**Salvar arquivos do servidor com tranquilidade**
-A cada salvamento, o conteúdo anterior do servidor é guardado como backup no seu PC (os últimos 5 de cada arquivo). Se a conexão cair, suas alterações continuam na aba, e o conteúdo não salvo volta mesmo depois de fechar e abrir o EditOne.
-
-**Editar arquivos de uma conta do servidor web**
-Digite o nome de uma conta (ex.: `www`) em **Editar como outro usuário (sudo)** na lista de servidores para abrir e salvar com as permissões dessa conta. O dono e as permissões do arquivo são mantidos.
-
-**Trocar arquivos entre o servidor e o PC**
-Arraste pastas ou arquivos do servidor do painel esquerdo para o Explorador do Windows para baixá-los, e solte arquivos ou pastas do Explorador em uma pasta do servidor para enviá-los. Se já existir um item com o mesmo nome, você escolhe entre **[Substituir]** e **[Ignorar]**. Clicando com o botão direito em um arquivo do servidor você também pode usar Novo arquivo · Nova pasta · Renomear · Excluir.
-
-**Pedir à IA que edite arquivos**
-1. Em **Configurações > Extensões**, clique em **[Usar]** no agente de IA que quiser usar, e ele será instalado.
-2. Com um arquivo aberto, clique no ícone do agente no canto superior direito para abrir uma aba de conversa. Na primeira vez, entre com a sua conta desse serviço.
-3. Peça algo como "adicione comentários a esta função", e a IA lê e edita o arquivo. Ela sabe qual arquivo está aberto e qual texto você selecionou, então basta dizer "este arquivo" ou "a parte selecionada". Arquivos abertos de um servidor funcionam do mesmo jeito.
-4. Abaixo da resposta aparece a lista de arquivos alterados. Clique na linha de um arquivo para ver no editor as linhas adicionadas em verde e as removidas em vermelho (clique de novo na mesma linha para tirar as marcas), e **[Reverter]** desfaz de uma vez tudo o que aquela conversa alterou.
-
-Com **[+]** você pode anexar arquivos ou imagens, e nas conversas recentes, no topo, pode abrir uma conversa anterior e continuá-la. Uma mensagem enviada enquanto o agente está trabalhando é enviada depois que a resposta atual terminar.
-
-**Ver o que a IA está fazendo**
-Os comandos que o agente executa e seus resultados, as alterações que ele faz (linhas adicionadas em verde, removidas em vermelho) e as imagens aparecem na conversa junto com as respostas, na ordem em que acontecem. De um conteúdo longo aparecem só algumas linhas; clique em **… mais n linhas** para abrir tudo. Ao reabrir uma conversa anterior, o trabalho feito também aparece. O uso do contexto (%) mostra o quanto a conversa cresceu; passe o mouse por cima para ver a quantidade exata.
-
-**Imprimir**
-**Arquivo > Imprimir** (Ctrl+P). Também é possível imprimir só a parte selecionada.
-
-**Modo escuro e idioma**
-Por padrão, o EditOne segue as configurações do Windows. Em **Configurações > Geral** você pode escolher o tema (Sistema · Claro · Escuro · Lavanda · Menta · Sépia · Rosa · Meia-noite · Floresta) e o idioma. A opção **Sistema** do idioma segue o formato regional do Windows.
-
-**Usar no macOS**
-Nos atalhos, pressione `⌘` no lugar de Ctrl e `⌥` no lugar de Alt: salvar é `⌘S`, e localizar e substituir em uma pasta é `⇧⌘F`. A edição de arquivos em servidores e os agentes de IA funcionam do mesmo jeito.
-
-**Usar no Linux**
-Os atalhos são os mesmos do Windows. Abra um único arquivo AppImage e edite arquivos de servidores SSH · SFTP · FTP · FTPS como se fossem locais.
-
-### Atalhos de teclado
+**Atalhos de teclado úteis**
 
 | Tecla | Ação | Tecla | Ação |
 |---|---|---|---|
-| Ctrl+N / Ctrl+O | Novo / Abrir | Ctrl+Shift+O | Abertura rápida remota |
-| Ctrl+S / Ctrl+Shift+S | Salvar / Salvar como | Ctrl+W | Fechar |
-| Ctrl+Shift+T | Reabrir aba fechada | Ctrl+Tab | Próxima aba |
-| Ctrl+F / Ctrl+H | Localizar / Substituir | Ctrl+Shift+F | Localizar/substituir na pasta |
-| F3 / Shift+F3 | Localizar próxima / anterior | Ctrl+G | Ir para a linha |
-| Ctrl+D | Duplicar seleção | Ctrl+Shift+L | Excluir linha |
-| Alt+seta para cima ou para baixo | Mover linha | Alt+C | Modo de seleção em coluna |
-| Ctrl+Shift+D | Adicionar próxima ocorrência | Alt+F3 | Selecionar todas as ocorrências |
-| Ctrl+/ | Alternar comentário | Alt+Shift+F | Formatar documento |
-| Ctrl+Shift+[ / ] | Recolher tudo / Expandir tudo | Ctrl+\\ | Dividir esquerda/direita |
-| Ctrl+Alt+V | Histórico da área de transferência | Ctrl+J | Inserir snippet |
-| Ctrl+Shift+R / P | Gravar / Executar macro | Ctrl+Shift+V | Visualização do Markdown |
-| Ctrl+Shift+E | Painel do Explorador | Ctrl++ / Ctrl+- / Ctrl+0 | Ampliar / Reduzir / Restaurar zoom |
+| `Ctrl+N` · `Ctrl+O` | Novo · Abrir | `Ctrl+Shift+O` | Abertura rápida remota |
+| `Ctrl+S` · `Ctrl+Shift+S` | Salvar · Salvar como | `Ctrl+W` | Fechar |
+| `Ctrl+Shift+T` | Reabrir aba fechada | `Ctrl+Tab` | Próxima aba |
+| `Ctrl+F` · `Ctrl+H` | Localizar · Substituir | `Ctrl+Shift+F` | Localizar/substituir na pasta |
+| `F3` · `Shift+F3` | Localizar próxima · Localizar anterior | `Ctrl+G` | Ir para a linha |
+| `Ctrl+D` | Duplicar seleção | `Ctrl+Shift+L` | Excluir linha |
+| `Alt+Acima` · `Alt+Abaixo` | Mover linha | `Alt+C` | Modo de seleção em coluna |
+| `Ctrl+Shift+D` | Adicionar próxima ocorrência | `Alt+F3` | Selecionar todas as ocorrências |
+| `Ctrl+/` | Alternar comentário | `Alt+Shift+F` | Formatar documento |
+| `Ctrl+Shift+[` · `Ctrl+Shift+]` | Recolher tudo · Expandir tudo | `Ctrl+\` | Dividir esquerda/direita |
+| `Ctrl+Alt+V` | Histórico da área de transferência | `Ctrl+J` | Inserir snippet |
+| `Ctrl+Shift+R` · `Ctrl+Shift+P` | Gravar macro · Executar macro | `Ctrl+Shift+V` | Visualização do Markdown |
+| `F6` | Ir para o outro painel | `Ctrl++` · `Ctrl+-` · `Ctrl+0` | Ampliar · Reduzir · Restaurar zoom |
+
+### Dicas
+
+**Quando a mesma palavra precisa mudar em dez lugares**
+
+![Painel esquerdo: price selecionado em quatro lugares ao mesmo tempo. Painel direito: só a coluna de códigos de status de um log, selecionada em retângulo](images/cursors-pt-BR.webp)
+
+Selecione a palavra e pressione `Ctrl+Shift+D` para adicionar mais uma ocorrência a cada vez. `Alt+F3` seleciona todas as ocorrências do documento. É só começar a digitar e todas mudam juntas (1). Para colocar cursores em pontos que não têm nada a ver um com o outro, segure `Ctrl` e clique.
+
+**Quando você precisa da seleção em coluna que o Bloco de Notas não tem**
+Segure `Alt` e arraste para selecionar um retângulo (2 na imagem acima). Serve para excluir ou copiar uma única coluna de um texto alinhado. Pelo teclado, ative o Modo de seleção em coluna com `Alt+C` e use `Shift` e as setas.
+
+**Quando a empresa muda de nome e dezenas de arquivos precisam acompanhar**
+
+![Janela Localizar/substituir na pasta com o texto, a pasta e os tipos de arquivo preenchidos, e o EditOne depois de clicar em uma linha do resultado](images/find-pt-BR.webp)
+
+Pressione `Ctrl+Shift+F` e digite o texto a localizar e o substituto (1) e a pasta (2). Escreva os tipos de arquivo como `*.php;*.js` e ative as opções de que precisar (3). Clique em **Localizar** (4) e os resultados aparecem embaixo; clique em uma linha para ir até aquele ponto (5).
+
+**Substituir tudo** mostra primeiro quantos lugares vão mudar e pergunta. Os arquivos abertos em abas mudam só dentro da aba, então você pode conferir tudo antes de salvar.
+
+**Quando você quer localizar só nos arquivos abertos**
+Pressione `Ctrl+F` e ative **Todas as abas** na barra de localizar. O EditOne localiza e substitui em todas as abas abertas.
+
+**Quando o Bloco de Notas mostra caracteres estranhos**
+
+![UTF-8 escolhido em Reabrir com codificação, no menu Documento, para ler de novo anotações com caracteres estranhos](images/encoding-pt-BR.webp)
+
+Se um arquivo txt está cheio de caracteres como "Ã£" no lugar de "ã", o arquivo em si geralmente está bom; ele só está sendo lido com a codificação errada. Clique em **Documento** (1), depois em **Reabrir com codificação** (2) e escolha UTF-8 (3). Para arquivos antigos em português, em que os acentos costumam virar "�", tente `windows-1252`; para japonês, `Shift_JIS`; e para chinês, `gb18030` ou `Big5`.
+
+**Quando você quer salvar em UTF-8 para os acentos nunca mais se perderem**
+Escolha `UTF-8` em **Documento > Codificação ao salvar** e salve. O mesmo menu alterna as quebras de linha entre CRLF e LF.
+
+**Quando é preciso converter para UTF-8 todos os arquivos de uma pasta**
+Em **Ferramentas > Converter codificação na pasta**, escolha a pasta e a codificação e clique em **Visualizar** para ver quais arquivos vão mudar. Deixe **Manter os originais como .bak** ativado, clique em **Aplicar** e fique tranquilo.
+
+**Quando você abre um arquivo de log grande que o Bloco de Notas sofre para carregar**
+Para arquivos com mais de 50 MB, você escolhe entre **Ler o início** e **Ler tudo**. O início abre na hora, e a aba é somente leitura para você não alterar nada sem querer.
+
+**Quando você não lembra o que alterou**
+
+![Comparação: config.php em edição à esquerda, o config.php salvo à direita e as linhas diferentes coloridas](images/compare-pt-BR.webp)
+
+**Ferramentas > Comparar com arquivo salvo** coloca o que você está editando (1) ao lado do arquivo salvo (2) e colore as linhas diferentes (3). `F8` vai para a próxima diferença e `Shift+F8` para a anterior.
+
+**Quando o computador apagou antes de você salvar**
+Enquanto você escreve, seu texto vai sendo guardado em segundo plano. Mesmo depois de uma queda de energia ou de um desligamento forçado, ele está de volta na aba na próxima vez que você abrir o EditOne. Inclusive aquela anotação que nunca chegou a ganhar nome.
+
+**Quando você fechou a aba errada**
+Pressione `Ctrl+Shift+T` e o arquivo que você acabou de fechar abre de novo. Continue pressionando para trazer de volta os que foram fechados antes dele.
+
+**Quando você precisa do que copiou antes da última coisa que copiou**
+
+![Lista do histórico da área de transferência aberta no cursor depois de "Página do evento: ", com o endereço da linha 1 sendo escolhido](images/clip-pt-BR.webp)
+
+`Ctrl+Alt+V` lista os textos que você copiou recentemente. Pressione o número ou dê um clique duplo (1) para colar. Copie primeiro várias coisas daqui e dali e depois cole só as que precisar, uma após a outra.
+
+**Quando você digita a mesma despedida em todo e-mail**
+Escreva uma abreviação e o texto que ela representa em **Ferramentas > Editar snippets**. No editor, digite a abreviação e pressione `Tab`, e ela vira o texto completo. Se esquecer a abreviação, escolha na lista com `Ctrl+J`. Cada sintaxe pode ter seus próprios snippets.
+
+**Quando é preciso remover linhas duplicadas de uma lista**
+Escolha **Editar > Ferramentas de linhas > Remover linhas duplicadas**. Sem nada selecionado, vale para o documento inteiro. **Classificar linhas** e **Remover espaços no final das linhas** ficam no mesmo lugar.
+
+**Quando toda linha precisa de aspas e vírgula**
+Selecione as linhas, abra **Editar > Ferramentas de linhas > Adicionar prefixo/sufixo às linhas** e digite o texto a adicionar no início e no fim. Transformar em lista uma coluna copiada do Excel leva poucos segundos.
+
+**Quando as linhas estão na ordem errada**
+Não precisa recortar e colar: segure `Alt` e pressione a seta para cima ou para baixo para mover a linha. `Ctrl+D` a duplica, `Ctrl+Shift+L` a exclui.
+
+**Quando você tem que repetir os mesmos passos cem vezes**
+Pressione `Ctrl+Shift+R`, faça uma vez à mão e pressione `Ctrl+Shift+R` de novo: agora é uma macro. `Ctrl+Shift+P` a repete uma vez. Ou digite 100 em **Ferramentas > Macro > Executar macro várias vezes** e vá buscar um café. Vai terminar antes de você voltar.
+
+**Quando o JSON está espremido em uma linha só**
+Pressione `Alt+Shift+F` e o JSON ou XML é organizado com o recuo certo.
+
+**Quando uma vírgula que falta quebra tudo**
+**Ferramentas > Verificar sintaxe** informa a linha e a coluna em que há algo errado. Verifica JSON · XML · PHP · JavaScript · CSS · HTML · Python.
+
+**Quando você ia procurar um site para converter maiúsculas, Base64 ou tempo Unix**
+Selecione o texto e abra **Editar > Converter**. MAIÚSCULAS · minúsculas · camelCase · snake_case, Base64 · URL · HTML · JSON, tempo Unix e datas, hashes MD5 · SHA: está tudo lá. Não precisa colar dados da empresa em um site que você não conhece.
+
+**Quando você quer dois arquivos lado a lado**
+`Ctrl+\` divide a janela em esquerda e direita. Para dividir em cima e embaixo, escolha **Exibir > Dividir superior/inferior**. Cada painel tem sua própria fileira de abas, e `F6` alterna entre eles. **Mover aba para o outro painel** manda o arquivo atual para o outro lado.
+
+**Quando você está lendo um código longo que outra pessoa escreveu**
+Recolha tudo com `Ctrl+Shift+[` e só fica o esqueleto. Clique no marcador ao lado do número de uma linha para expandir só a parte que interessa. Coloque o cursor em uma palavra e a mesma palavra é realçada em todo lugar.
+
+**Quando você quer ver o README enquanto escreve**
+Pressione `Ctrl+Shift+V` em um arquivo Markdown para ter ao lado uma visualização que acompanha o que você digita.
+
+**Quando você quer abrir arquivos pelo botão direito (versão instalada no Windows)**
+Clique com o botão direito em um arquivo para **Editar com EditOne**, ou em uma pasta para **Abrir no EditOne**. No Windows 11, eles ficam direto no menu principal. Ative ou desative com **Usar menu de contexto** em **Configurações > Geral**.
+
+**Quando os arquivos txt devem abrir no EditOne com clique duplo (versão instalada no Windows)**
+Marque as extensões em **Configurações > Associações**. Se outro programa já é dono de uma extensão, aparece **Não aplicado**. Clique ali para abrir a janela de escolha do Windows e selecione o EditOne.
+
+**Quando você já está em casa e pedem uma correção no site**
+Se o servidor está na sua lista, abra o EditOne, escolha o servidor, abra o arquivo, corrija e pressione `Ctrl+S`. É só isso. Se souber o caminho, pressione `Ctrl+Shift+O` e digite **servidor:caminho**, como `web:/var/www/index.php`, para abrir direto.
+
+**Quando um colega está editando o mesmo arquivo no servidor**
+
+![Mensagem de que o arquivo foi alterado no servidor, com a opção de Comparar com servidor ou Substituir](images/conflict-pt-BR.webp)
+
+Antes de salvar, o EditOne verifica se o arquivo no servidor mudou nesse meio-tempo. Se mudou, veja as diferenças com **Comparar com servidor** (1) e decida, ou escolha **Substituir** (2). Você nunca apaga o trabalho de um colega sem saber.
+
+**Quando salvar em um servidor em produção faz a mão tremer**
+Cada salvamento faz backup, no seu próprio computador, do conteúdo anterior do arquivo do servidor, os últimos 5 de cada arquivo. Se a conexão cair, suas alterações continuam na aba.
+
+**Quando o arquivo pertence à conta do servidor web**
+Digite um nome de conta como `www` em **Editar como outro usuário (sudo)** na lista de servidores, e os arquivos são abertos e salvos com as permissões dessa conta. O dono e as permissões do arquivo continuam como estavam.
+
+**Quando abrir um programa de FTP separado dá trabalho demais**
+Arraste arquivos ou pastas do Explorador de Arquivos do Windows para uma pasta do servidor no Explorador do EditOne para enviá-los; arraste no sentido contrário para baixá-los. Se um nome já existir, você escolhe se quer substituir ou ignorar. Clique com o botão direito em um arquivo do servidor para criar um arquivo ou uma pasta, renomeá-lo ou excluí-lo.
+
+**Quando você prefere que a IA edite o código**
+
+![EditOne com uma aba de conversa aberta pelo ícone de agente, um pedido de comentário e as linhas adicionadas em verde](images/ai-pt-BR.webp)
+
+1. Em **Configurações > Extensões**, clique em **Usar** ao lado do agente de IA que você quer, e ele é instalado.
+2. Com um arquivo aberto, clique no ícone de agente no canto superior direito (1 na imagem). Na primeira vez, entre com a sua conta desse serviço.
+3. Digite algo como "adicione comentários a esta função" e envie (2). O agente sabe qual arquivo está aberto e qual texto você selecionou, então basta dizer "este arquivo" ou "a parte selecionada". Com arquivos abertos de um servidor é igual.
+4. Os arquivos alterados aparecem abaixo da resposta. Clique em um deles (3) para ver as linhas adicionadas em verde e as removidas em vermelho (4). Se não gostar, clique em **Reverter** (5).
+
+**Quando você se pergunta o que a IA está aprontando**
+Os comandos que ela executa, os resultados e as alterações aparecem na conversa, em ordem. Clique em **… mais n linhas** para expandir um conteúdo longo. Uma mensagem enviada enquanto ela trabalha sai quando a resposta atual termina. Anexe arquivos ou imagens com **+** e abra uma conversa anterior nas conversas recentes para continuá-la.
+
+**Quando a tela branca incomoda os olhos à noite**
+Escolha o tema Escuro, Meia-noite ou Floresta em **Configurações > Geral**. Se você gosta da cor do papel, tem o Sépia. Se não mexer em nada, o EditOne segue a configuração clara ou escura do Windows.
+
+**Quando você precisa dele no papel (Windows)**
+Imprima com `Ctrl+P`. Também dá para imprimir só a parte selecionada.
+
+**Quando você usa um Mac**
+Nos atalhos, leia `⌘` no lugar de `Ctrl` e `⌥` no lugar de `Alt`. Salvar é `⌘S`, e Localizar/substituir na pasta é `⇧⌘F`.
+
+### Perguntas frequentes
+
+#### Procuro uma alternativa grátis ao Bloco de Notas. O EditOne dá conta?
+
+Tudo o que você fazia no Bloco de Notas funciona. Além disso, você ganha abas, recuperação depois de um desligamento repentino, edição de muitas linhas de uma vez, localizar e substituir em uma pasta e modo escuro. E é grátis no trabalho e na escola também.
+
+#### Como corrigir caracteres estranhos em um arquivo txt?
+
+Abra o arquivo no EditOne e escolha `UTF-8` ou `windows-1252` em **Documento > Reabrir com codificação**. Quando o texto aparecer certo, defina **Documento > Codificação ao salvar** como `UTF-8` e salve. O importante é não salvar enquanto ele ainda estiver com caracteres estranhos.
+
+#### Como abrir um arquivo txt muito grande ou um arquivo de log no Windows?
+
+Solte-o na janela. Se passar de 50 MB, você escolhe entre dar uma olhada rápida no início e ler tudo.
+
+#### Como localizar e substituir texto em vários arquivos de uma vez?
+
+Pressione `Ctrl+Shift+F`, digite o texto a localizar, o substituto e a pasta e clique em **Substituir tudo**. Antes, você vê quantos lugares vão mudar e precisa confirmar.
+
+#### Dá para editar arquivos por SSH, SFTP ou FTP sem baixar?
+
+Sim. Adicione o servidor em **Arquivo > Servidores** e escolha-o no Explorador para ver as pastas dele. Abra um arquivo, edite, pressione `Ctrl+S` e ele é salvo direto no servidor.
+
+#### Funciona no Mac e no Linux?
+
+Sim. Há um dmg para macOS e um AppImage para Linux. A edição de arquivos em um servidor e os agentes de IA também estão incluídos neles.
+
+#### Dá para usar sem instalar?
+
+A versão portátil para Windows roda direto da pasta descompactada, e a versão para Linux é um único arquivo que você executa.
 
 ## Configuração
 
-Tudo é alterado em **Configurações** (**Ferramentas > Configurações**) e aplicado na hora. **[Redefinir]** restaura os padrões.
+![Janela Configurações com as categorias Geral, Extensões, Associações e Sobre, e as opções de tema, idioma e fonte](images/prefs-pt-BR.webp)
 
-| Categoria | Item | Padrão |
-|---|---|---|
-| Geral | Tema (Sistema · Claro · Escuro · Lavanda · Menta · Sépia · Rosa · Meia-noite · Floresta) | Sistema |
-| Geral | Idioma (Sistema + 22 idiomas) | Sistema |
-| Geral | Fonte · Tamanho da fonte | Consolas · 10 |
-| Geral | Largura da tabulação · Inserir caracteres de tabulação | 4 · Ligado |
-| Geral | Recuo automático | Ligado |
-| Geral | Continuar a última sessão ao iniciar | Ligado |
-| Geral | Usar menu de contexto | Ativado pelo instalador |
-| Extensões | Usar · remover agentes de IA | Nenhum |
-| Associações | Extensões abertas no EditOne com clique duplo | Nenhuma |
+Altere as configurações em **Ferramentas > Configurações**; as mudanças valem na hora. **Redefinir** restaura os valores padrão.
 
-Números de linha · Mostrar espaços em branco · Quebra automática de linha · Guias de recuo · Realçar palavra igual · Dobramento de código são ativados e desativados no menu **Exibir**. O tamanho da janela, a largura do painel esquerdo e a divisão da tela são restaurados na próxima vez que você abrir o programa. **Sobre** mostra a versão e as licenças de código aberto.
+| N.º | Categoria | Item | Padrão |
+|---|---|---|---|
+| 1 | Geral | Tema (Sistema · Claro · Escuro · Lavanda · Menta · Sépia · Rosa · Meia-noite · Floresta) | Sistema |
+| 1 | Geral | Idioma (Sistema + 22 idiomas) | Sistema |
+| 1 | Geral | Fonte · Tamanho da fonte | Consolas · 10 |
+| 1 | Geral | Largura da tabulação · Inserir caracteres de tabulação | 4 · Ativado |
+| 1 | Geral | Recuo automático | Ativado |
+| 1 | Geral | Continuar a última sessão ao iniciar | Ativado |
+| 1 | Geral | Usar menu de contexto (versão instalada no Windows) | Ativado após a instalação |
+| 2 | Extensões | Usar · remover agentes de IA | Nenhum |
+| 3 | Associações | Extensões que abrem no EditOne com clique duplo (versão instalada no Windows) | Nenhuma |
+| 4 | Sobre | Versão, licenças de código aberto | |
+
+Números de linha · Mostrar espaços em branco · Quebra automática de linha · Guias de recuo · Realçar palavra igual · Dobramento de código são ativados e desativados no menu **Exibir**. O tamanho da janela, a largura do Explorador e a tela dividida voltam na próxima vez que você abrir o EditOne.
 
 ## Requisitos
 
 - Windows 10 ou Windows 11, **64 bits**
 - macOS 12 ou posterior (Apple silicon · Intel)
-- Linux de **64 bits** (x86_64): Ubuntu 22.04, Debian 12 ou posterior
-- Nenhum runtime ou componente adicional é necessário.
-- Os agentes de IA são baixados no primeiro uso e precisam de conexão com a internet e de uma conta no serviço.
+- Linux **64 bits** (x86_64) — Ubuntu 22.04 · Debian 12 ou posterior
+- Não é preciso instalar nenhum runtime ou componente extra.
+- Os agentes de IA são baixados no primeiro uso e precisam de conexão com a internet e de uma conta nesse serviço.
 
 ## Atualizações
 
-O EditOne **não** se atualiza sozinho. Ao iniciar, ele verifica se há uma nova versão e apenas avisa; novas versões são publicadas manualmente após verificação interna e anunciadas na [página do EditOne](https://kilho.net/editone). Veja o [aviso sobre a política de atualizações](https://en.kilho.net/archives/notice/2940).
+O EditOne **não** se atualiza sozinho. Ao abrir, ele verifica se há uma nova versão e apenas avisa; as novas versões são publicadas manualmente depois de uma verificação interna e anunciadas na [página do EditOne](https://kilho.net/editone). Consulte o [aviso sobre a política de atualizações](https://en.kilho.net/archives/notice/2940).
 
 ## Licença
 
-O EditOne é **Freeware**. Use-o em qualquer lugar — em casa, no trabalho, em escolas e em órgãos públicos — sem restrições e de graça, e redistribua-o livremente em sua forma não modificada. As licenças dos componentes de código aberto usados por ele podem ser vistas em **Configurações > Sobre**.
+O EditOne é **Freeware**. Use no trabalho, em casa, em órgãos públicos e em escolas, de graça e sem restrições, e redistribua livremente sem modificações. As licenças dos componentes de código aberto que ele usa são mostradas em **Configurações > Sobre**.
 
 ## Links
 
 - Site: <https://kilho.net/editone>
+- Apresentação: <https://editone.kilho.net>
 - Fórum: <https://kilho.top/forum/qna>
 - X (Twitter): <https://www.twitter.com/kilhonet>
 
